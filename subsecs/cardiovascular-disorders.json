@@ -1,0 +1,516 @@
+{
+  "source": "https://www.msdmanuals.com/professional/cardiovascular-disorders",
+  "page_title": "",
+  "expanded_controls_clicked": 0,
+  "count": 127,
+  "items": [
+    {
+      "title": "Cardiac Auscultation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiac-auscultation"
+    },
+    {
+      "title": "Cardiovascular Examination",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiovascular-examination"
+    },
+    {
+      "title": "Introduction to the Cardiac Patient",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/introduction-to-the-cardiac-patient"
+    },
+    {
+      "title": "Arrhythmogenic Right Ventricular Cardiomyopathy",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/arrhythmogenic-right-ventricular-cardiomyopathy"
+    },
+    {
+      "title": "Brugada Syndrome",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/brugada-syndrome"
+    },
+    {
+      "title": "Cardiac Sarcoidosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/cardiac-sarcoidosis"
+    },
+    {
+      "title": "Catecholaminergic Polymorphic Ventricular Tachycardia",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/catecholaminergic-polymorphic-ventricular-tachycardia"
+    },
+    {
+      "title": "Early Repolarization Syndrome",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/early-repolarization-syndrome"
+    },
+    {
+      "title": "Hypertrophic Cardiomyopathy Arrhythmias",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/hypertrophic-cardiomyopathy-arrhythmias"
+    },
+    {
+      "title": "Isolated Progressive Cardiac Conduction Disease",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/isolated-progressive-cardiac-conduction-disease"
+    },
+    {
+      "title": "Lamin A/C Cardiomyopathies (Cardiolaminopathies)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/lamin-a-c-cardiomyopathies-cardiolaminopathies"
+    },
+    {
+      "title": "Long QT Interval Syndromes",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/long-qt-interval-syndromes"
+    },
+    {
+      "title": "Non-Compaction Cardiomyopathy",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/non-compaction-cardiomyopathy"
+    },
+    {
+      "title": "Overview of Arrhythmogenic Cardiomyopathies",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/overview-of-arrhythmogenic-cardiomyopathies"
+    },
+    {
+      "title": "Overview of Channelopathies",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/overview-of-channelopathies"
+    },
+    {
+      "title": "Short QT Interval Syndromes",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arrhythmogenic-cardiac-disorders/short-qt-interval-syndromes"
+    },
+    {
+      "title": "Atherosclerosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arteriosclerosis/atherosclerosis"
+    },
+    {
+      "title": "Nonatheromatous Arteriosclerosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arteriosclerosis/nonatheromatous-arteriosclerosis"
+    },
+    {
+      "title": "Overview of Arteriosclerosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arteriosclerosis/overview-of-arteriosclerosis"
+    },
+    {
+      "title": "Cardiac Tumors",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiac-tumors/cardiac-tumors"
+    },
+    {
+      "title": "Dilated Cardiomyopathy",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiomyopathies/dilated-cardiomyopathy"
+    },
+    {
+      "title": "Hypertrophic Cardiomyopathy",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiomyopathies/hypertrophic-cardiomyopathy"
+    },
+    {
+      "title": "Overview of Cardiomyopathies",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiomyopathies/overview-of-cardiomyopathies"
+    },
+    {
+      "title": "Restrictive Cardiomyopathy",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiomyopathies/restrictive-cardiomyopathy"
+    },
+    {
+      "title": "Cardiac Catheterization",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/cardiac-catheterization"
+    },
+    {
+      "title": "Cardiac Imaging Tests",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/cardiac-imaging-tests"
+    },
+    {
+      "title": "Echocardiography",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/echocardiography"
+    },
+    {
+      "title": "Electrocardiography",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrocardiography"
+    },
+    {
+      "title": "Electrophysiologic Studies (EPS)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/electrophysiologic-studies-eps"
+    },
+    {
+      "title": "Overview of Cardiovascular Tests and Procedures",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/overview-of-cardiovascular-tests-and-procedures"
+    },
+    {
+      "title": "Radionuclide Imaging of the Heart",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/radionuclide-imaging-of-the-heart"
+    },
+    {
+      "title": "Stress Testing",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/stress-testing"
+    },
+    {
+      "title": "Tilt Table Testing",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/cardiovascular-tests-and-procedures/tilt-table-testing"
+    },
+    {
+      "title": "Acute Myocardial Infarction (MI)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/acute-myocardial-infarction-mi"
+    },
+    {
+      "title": "Angina Pectoris",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/angina-pectoris"
+    },
+    {
+      "title": "Complications of Acute Coronary Syndromes",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/complications-of-acute-coronary-syndromes"
+    },
+    {
+      "title": "Coronary Artery Bypass Grafting (CABG)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/coronary-artery-bypass-grafting-cabg"
+    },
+    {
+      "title": "Medications for Acute Coronary Syndromes",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/medications-for-acute-coronary-syndromes"
+    },
+    {
+      "title": "Microvascular Angina",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/microvascular-angina"
+    },
+    {
+      "title": "Overview of Acute Coronary Syndromes (ACS)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-acute-coronary-syndromes-acs"
+    },
+    {
+      "title": "Overview of Coronary Artery Disease",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-coronary-artery-disease"
+    },
+    {
+      "title": "Overview of Revascularization for Acute Coronary Syndromes",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/overview-of-revascularization-for-acute-coronary-syndromes"
+    },
+    {
+      "title": "Percutaneous Coronary Interventions (PCI)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/percutaneous-coronary-interventions-pci"
+    },
+    {
+      "title": "Unstable Angina",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/unstable-angina"
+    },
+    {
+      "title": "Vasospastic Angina",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/coronary-artery-disease/vasospastic-angina"
+    },
+    {
+      "title": "Abdominal Aortic Aneurysms (AAA)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/abdominal-aortic-aneurysms-aaa"
+    },
+    {
+      "title": "Abdominal Aortic Branch Occlusion",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/abdominal-aortic-branch-occlusion"
+    },
+    {
+      "title": "Aortic Branch Aneurysms",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-branch-aneurysms"
+    },
+    {
+      "title": "Aortic Dissection",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection"
+    },
+    {
+      "title": "Aortitis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/aortitis"
+    },
+    {
+      "title": "Overview of Aortic Aneurysms",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/overview-of-aortic-aneurysms"
+    },
+    {
+      "title": "Thoracic Aortic Aneurysms",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/diseases-of-the-aorta-and-its-branches/thoracic-aortic-aneurysms"
+    },
+    {
+      "title": "Infective Endocarditis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/infective-endocarditis"
+    },
+    {
+      "title": "Noninfective Endocarditis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/endocarditis/noninfective-endocarditis"
+    },
+    {
+      "title": "Acute Heart Failure",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/acute-heart-failure"
+    },
+    {
+      "title": "Chronic Heart Failure",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/chronic-heart-failure"
+    },
+    {
+      "title": "Heart Transplantation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/heart-transplantation"
+    },
+    {
+      "title": "Medications for Heart Failure",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/medications-for-heart-failure"
+    },
+    {
+      "title": "Overview of Heart Failure",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/overview-of-heart-failure"
+    },
+    {
+      "title": "Pulmonary Edema",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/pulmonary-edema"
+    },
+    {
+      "title": "Right Heart Failure and Cor Pulmonale",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/heart-failure/right-heart-failure-and-cor-pulmonale"
+    },
+    {
+      "title": "Hypertension",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+    },
+    {
+      "title": "Hypertensive Emergencies",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/hypertensive-emergencies"
+    },
+    {
+      "title": "Medications for Hypertension",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/medications-for-hypertension"
+    },
+    {
+      "title": "Renovascular Hypertension",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/hypertension/renovascular-hypertension"
+    },
+    {
+      "title": "Lymphadenopathy",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/lymphadenopathy"
+    },
+    {
+      "title": "Lymphedema",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/lymphedema"
+    },
+    {
+      "title": "Overview of the Lymphatic System",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/lymphatic-disorders/overview-of-the-lymphatic-system"
+    },
+    {
+      "title": "Myocarditis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/myocarditis-and-pericarditis/myocarditis"
+    },
+    {
+      "title": "Pericarditis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/myocarditis-and-pericarditis/pericarditis"
+    },
+    {
+      "title": "Ablation for Cardiac Arrhythmia",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/ablation-for-cardiac-arrhythmia"
+    },
+    {
+      "title": "Cardiac Pacemakers",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/cardiac-pacemakers"
+    },
+    {
+      "title": "Cardiac Resynchronization Therapy (CRT)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/cardiac-resynchronization-therapy-crt"
+    },
+    {
+      "title": "Direct Current (DC) Cardioversion-Defibrillation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/direct-current-dc-cardioversion-defibrillation"
+    },
+    {
+      "title": "Implantable Cardioverter-Defibrillators (ICD)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/implantable-cardioverter-defibrillators-icd"
+    },
+    {
+      "title": "Medications for Arrhythmias",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/medications-for-arrhythmias"
+    },
+    {
+      "title": "Overview of Arrhythmias",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/overview-of-arrhythmias-and-conduction-disorders/overview-of-arrhythmias"
+    },
+    {
+      "title": "Acrocyanosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/acrocyanosis"
+    },
+    {
+      "title": "Acute Limb Ischemia",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/acute-limb-ischemia"
+    },
+    {
+      "title": "Erythromelalgia",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/erythromelalgia"
+    },
+    {
+      "title": "Fibromuscular Dysplasia",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/fibromuscular-dysplasia"
+    },
+    {
+      "title": "Peripheral Artery Aneurysms",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/peripheral-artery-aneurysms"
+    },
+    {
+      "title": "Peripheral Artery Disease",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/peripheral-artery-disease"
+    },
+    {
+      "title": "Raynaud Phenomenon",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/raynaud-phenomenon"
+    },
+    {
+      "title": "Thromboangiitis Obliterans",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-artery-disorders/thromboangiitis-obliterans"
+    },
+    {
+      "title": "Arteriovenous Fistula",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/arteriovenous-fistula"
+    },
+    {
+      "title": "Chronic Venous Insufficiency and Post-Thrombotic Syndrome",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/chronic-venous-insufficiency-and-post-thrombotic-syndrome"
+    },
+    {
+      "title": "Deep Venous Thrombosis (DVT)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt"
+    },
+    {
+      "title": "Deep Venous Thrombosis (DVT) Prevention",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/deep-venous-thrombosis-dvt-prevention"
+    },
+    {
+      "title": "Idiopathic Telangiectasias",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/idiopathic-telangiectasias"
+    },
+    {
+      "title": "Medications for Deep Venous Thrombosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/medications-for-deep-venous-thrombosis"
+    },
+    {
+      "title": "Superficial Venous Thrombosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/superficial-venous-thrombosis"
+    },
+    {
+      "title": "Varicose Veins",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/peripheral-venous-disorders/varicose-veins"
+    },
+    {
+      "title": "Atrial Fibrillation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation"
+    },
+    {
+      "title": "Atrial Fibrillation and Wolff-Parkinson-White Syndrome (WPW Syndrome)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-fibrillation-and-wolff-parkinson-white-syndrome-wpw-syndrome"
+    },
+    {
+      "title": "Atrial Flutter",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrial-flutter"
+    },
+    {
+      "title": "Atrioventricular Block",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/atrioventricular-block"
+    },
+    {
+      "title": "Bundle Branch Block and Fascicular Block",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/bundle-branch-block-and-fascicular-block"
+    },
+    {
+      "title": "Ectopic Supraventricular Arrhythmias",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ectopic-supraventricular-arrhythmias"
+    },
+    {
+      "title": "Emergency Treatment of Arrhythmias",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/emergency-treatment-of-arrhythmias"
+    },
+    {
+      "title": "Reentrant (Paroxysmal) Supraventricular Tachycardias (PSVT)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/reentrant-paroxysmal-supraventricular-tachycardias-psvt"
+    },
+    {
+      "title": "Sick Sinus Syndrome",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/sick-sinus-syndrome"
+    },
+    {
+      "title": "Syndrome of Inappropriate Sinus Tachycardia",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/syndrome-of-inappropriate-sinus-tachycardia"
+    },
+    {
+      "title": "Torsades de Pointes Ventricular Tachycardia",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/torsades-de-pointes-ventricular-tachycardia"
+    },
+    {
+      "title": "Ventricular Fibrillation (VF)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-fibrillation-vf"
+    },
+    {
+      "title": "Ventricular Premature Beats (VPB)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-premature-beats-vpb"
+    },
+    {
+      "title": "Ventricular Tachycardia (VT)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/ventricular-tachycardia-vt"
+    },
+    {
+      "title": "Wolff-Parkinson-White Syndrome (WPW Syndrome)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/specific-cardiac-arrhythmias/wolff-parkinson-white-syndrome-wpw-syndrome"
+    },
+    {
+      "title": "Athlete’s Heart",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/sports-and-the-heart/athlete-s-heart"
+    },
+    {
+      "title": "Screening for Sports Participation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/sports-and-the-heart/screening-for-sports-participation"
+    },
+    {
+      "title": "Sudden Cardiac Death in Athletes",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/sports-and-the-heart/sudden-cardiac-death-in-athletes"
+    },
+    {
+      "title": "Chest Pain",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/chest-pain"
+    },
+    {
+      "title": "Edema",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/edema"
+    },
+    {
+      "title": "Limb Pain",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/limb-pain"
+    },
+    {
+      "title": "Orthostatic Hypotension",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/orthostatic-hypotension"
+    },
+    {
+      "title": "Palpitations",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/palpitations"
+    },
+    {
+      "title": "Syncope",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/symptoms-of-cardiovascular-disorders/syncope"
+    },
+    {
+      "title": "Aortic Regurgitation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/aortic-regurgitation"
+    },
+    {
+      "title": "Aortic Stenosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/aortic-stenosis"
+    },
+    {
+      "title": "Mitral Regurgitation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-regurgitation"
+    },
+    {
+      "title": "Mitral Stenosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-stenosis"
+    },
+    {
+      "title": "Mitral Valve Prolapse (MVP)",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-valve-prolapse-mvp"
+    },
+    {
+      "title": "Overview of Cardiac Valvular Disorders",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/overview-of-cardiac-valvular-disorders"
+    },
+    {
+      "title": "Pulmonary Regurgitation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/pulmonary-regurgitation"
+    },
+    {
+      "title": "Pulmonary Stenosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/pulmonary-stenosis"
+    },
+    {
+      "title": "Tricuspid Regurgitation",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/tricuspid-regurgitation"
+    },
+    {
+      "title": "Tricuspid Stenosis",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/valvular-disorders/tricuspid-stenosis"
+    }
+  ]
+}

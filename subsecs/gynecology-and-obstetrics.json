@@ -1,0 +1,604 @@
+{
+  "source": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics",
+  "page_title": "",
+  "expanded_controls_clicked": 0,
+  "count": 149,
+  "items": [
+    {
+      "title": "Abnormal Uterine Bleeding",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/abnormal-uterine-bleeding"
+    },
+    {
+      "title": "Amenorrhea",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/amenorrhea"
+    },
+    {
+      "title": "Dysmenorrhea",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/dysmenorrhea"
+    },
+    {
+      "title": "Introduction to Abnormal Uterine Bleeding",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/introduction-to-abnormal-uterine-bleeding"
+    },
+    {
+      "title": "Pelvic Venous Disorders",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/pelvic-venous-disorders"
+    },
+    {
+      "title": "Polycystic Ovary Syndrome (PCOS)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/polycystic-ovary-syndrome-pcos"
+    },
+    {
+      "title": "Premenstrual Syndrome (PMS)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/premenstrual-syndrome-pms"
+    },
+    {
+      "title": "Primary Ovarian Insufficiency",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/abnormal-uterine-bleeding/primary-ovarian-insufficiency"
+    },
+    {
+      "title": "Cervical Insufficiency",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/cervical-insufficiency"
+    },
+    {
+      "title": "Hemolytic Disease of the Fetus and Neonate",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/hemolytic-disease-of-the-fetus-and-neonate"
+    },
+    {
+      "title": "Hyperemesis Gravidarum",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/hyperemesis-gravidarum"
+    },
+    {
+      "title": "Maternal Mortality and Perinatal Mortality",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/maternal-mortality-and-perinatal-mortality"
+    },
+    {
+      "title": "Oligohydramnios",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/oligohydramnios"
+    },
+    {
+      "title": "Overview of High-Risk Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/overview-of-high-risk-pregnancy"
+    },
+    {
+      "title": "Pemphigoid Gestationis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/pemphigoid-gestationis"
+    },
+    {
+      "title": "Placenta Previa",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa"
+    },
+    {
+      "title": "Placental Abruption (Abruptio Placentae)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placental-abruption-abruptio-placentae"
+    },
+    {
+      "title": "Polyhydramnios",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/polyhydramnios"
+    },
+    {
+      "title": "Polymorphic Eruption of Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/polymorphic-eruption-of-pregnancy"
+    },
+    {
+      "title": "Preeclampsia and Eclampsia",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preeclampsia-and-eclampsia"
+    },
+    {
+      "title": "Prelabor Rupture of Membranes (PROM)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/prelabor-rupture-of-membranes-prom"
+    },
+    {
+      "title": "Preterm Labor",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preterm-labor"
+    },
+    {
+      "title": "Risk Factors for Pregnancy Complications",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/risk-factors-for-pregnancy-complications"
+    },
+    {
+      "title": "Stillbirth",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/stillbirth"
+    },
+    {
+      "title": "Vasa Previa",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/vasa-previa"
+    },
+    {
+      "title": "Gynecologic Diagnostic Tests and Procedures",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-gynecologic-patient/gynecologic-diagnostic-tests-and-procedures"
+    },
+    {
+      "title": "Gynecologic Evaluation in Children and Adolescents",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-gynecologic-patient/gynecologic-evaluation-in-children-and-adolescents"
+    },
+    {
+      "title": "Obstetric and Gynecologic History",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-gynecologic-patient/obstetric-and-gynecologic-history"
+    },
+    {
+      "title": "Pelvic Examination",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-gynecologic-patient/pelvic-examination"
+    },
+    {
+      "title": "Well-Woman Visits",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-gynecologic-patient/well-woman-visits"
+    },
+    {
+      "title": "Anemia in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/anemia-in-pregnancy"
+    },
+    {
+      "title": "Evaluation of the Obstetric Patient",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/evaluation-of-the-obstetric-patient"
+    },
+    {
+      "title": "Fertilization and Development of the Embryo",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/fertilization-and-development-of-the-embryo"
+    },
+    {
+      "title": "Infectious Disease in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/infectious-disease-in-pregnancy"
+    },
+    {
+      "title": "Late-Term and Postterm Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/late-term-and-postterm-pregnancy"
+    },
+    {
+      "title": "Multifetal Gestation",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/multifetal-gestation"
+    },
+    {
+      "title": "Physiology of Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/physiology-of-pregnancy"
+    },
+    {
+      "title": "Thromboembolic Disorders in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/thromboembolic-disorders-in-pregnancy"
+    },
+    {
+      "title": "Urinary Tract Infection in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/approach-to-the-pregnant-woman-and-prenatal-care/urinary-tract-infection-in-pregnancy"
+    },
+    {
+      "title": "Breast Masses (Breast Lumps)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/breast-masses-breast-lumps"
+    },
+    {
+      "title": "Evaluation of Breast Disorders",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/evaluation-of-breast-disorders"
+    },
+    {
+      "title": "Mastalgia (Breast Pain)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/mastalgia-breast-pain"
+    },
+    {
+      "title": "Nipple Discharge",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/breast-disorders/nipple-discharge"
+    },
+    {
+      "title": "Drug Safety in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/drug-safety-in-pregnancy/drug-safety-in-pregnancy"
+    },
+    {
+      "title": "Social and Illicit Drugs During Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/drug-safety-in-pregnancy/social-and-illicit-drugs-during-pregnancy"
+    },
+    {
+      "title": "Ectopic Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/ectopic-pregnancy"
+    },
+    {
+      "title": "Septic Abortion",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/septic-abortion"
+    },
+    {
+      "title": "Spontaneous Abortion",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/early-pregnancy-disorders/spontaneous-abortion"
+    },
+    {
+      "title": "Endometriosis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/endometriosis/endometriosis"
+    },
+    {
+      "title": "Vulvar Endometriomas",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/endometriosis/vulvar-endometriomas"
+    },
+    {
+      "title": "Barrier and Other Pericoital Contraceptives",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/barrier-and-other-pericoital-contraceptives"
+    },
+    {
+      "title": "Emergency Contraception",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/emergency-contraception"
+    },
+    {
+      "title": "Fertility Awareness‒Based Methods of Contraception",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/fertility-awareness-based-methods-of-contraception"
+    },
+    {
+      "title": "Intrauterine Device (IUDs; IUD)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/intrauterine-device-iuds-iud"
+    },
+    {
+      "title": "Oral Contraceptives",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/oral-contraceptives"
+    },
+    {
+      "title": "Overview of Contraception",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/overview-of-contraception"
+    },
+    {
+      "title": "Permanent Contraception",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/permanent-contraception"
+    },
+    {
+      "title": "Procedural and Medical Abortion",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/procedural-and-medical-abortion"
+    },
+    {
+      "title": "Progestin Contraceptive Injections",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/progestin-contraceptive-injections"
+    },
+    {
+      "title": "Subdermal Contraceptive Implants",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/subdermal-contraceptive-implants"
+    },
+    {
+      "title": "Transdermal and Vaginal Ring Hormonal Contraceptives",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/family-planning/transdermal-and-vaginal-ring-hormonal-contraceptives"
+    },
+    {
+      "title": "Female Reproductive Endocrinology",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-reproductive-endocrinology/female-reproductive-endocrinology"
+    },
+    {
+      "title": "Female Orgasmic Disorder",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-sexual-function-and-dysfunction/female-orgasmic-disorder"
+    },
+    {
+      "title": "Genito-Pelvic Pain/Penetration Disorder",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-sexual-function-and-dysfunction/genito-pelvic-pain-penetration-disorder"
+    },
+    {
+      "title": "Overview of Female Sexual Function and Dysfunction",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-sexual-function-and-dysfunction/overview-of-female-sexual-function-and-dysfunction"
+    },
+    {
+      "title": "Persistent Genital Arousal Disorder",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-sexual-function-and-dysfunction/persistent-genital-arousal-disorder"
+    },
+    {
+      "title": "Pregnancy-Related and Postpartum Sexual Dysfunction",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-sexual-function-and-dysfunction/pregnancy-related-and-postpartum-sexual-dysfunction"
+    },
+    {
+      "title": "Sexual Interest/Arousal Disorder",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/female-sexual-function-and-dysfunction/sexual-interest-arousal-disorder"
+    },
+    {
+      "title": "Abnormal Cervical Mucus",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/abnormal-cervical-mucus"
+    },
+    {
+      "title": "Assisted Reproductive Technologies",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/assisted-reproductive-technologies"
+    },
+    {
+      "title": "Diminished Ovarian Reserve",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/diminished-ovarian-reserve"
+    },
+    {
+      "title": "Overview of Infertility",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/overview-of-infertility"
+    },
+    {
+      "title": "Ovulatory Dysfunction",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/ovulatory-dysfunction"
+    },
+    {
+      "title": "Recurrent Pregnancy Loss",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/recurrent-pregnancy-loss"
+    },
+    {
+      "title": "Sperm Disorders",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/sperm-disorders"
+    },
+    {
+      "title": "Tubal Dysfunction and Pelvic Abnormalities",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/tubal-dysfunction-and-pelvic-abnormalities"
+    },
+    {
+      "title": "Unexplained Infertility",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/infertility-and-recurrent-pregnancy-loss/unexplained-infertility"
+    },
+    {
+      "title": "Amniotic Fluid Embolism",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/amniotic-fluid-embolism"
+    },
+    {
+      "title": "Fetal Presentation, Position, and Lie (Including Breech Presentation)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/fetal-presentation-position-and-lie-including-breech-presentation"
+    },
+    {
+      "title": "Intraamniotic Infection",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/intraamniotic-infection"
+    },
+    {
+      "title": "Introduction to Intrapartum Complications",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/introduction-to-intrapartum-complications"
+    },
+    {
+      "title": "Placenta Accreta",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/placenta-accreta"
+    },
+    {
+      "title": "Postpartum Hemorrhage",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/postpartum-hemorrhage"
+    },
+    {
+      "title": "Shoulder Dystocia",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/shoulder-dystocia"
+    },
+    {
+      "title": "Umbilical Cord Prolapse",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/umbilical-cord-prolapse"
+    },
+    {
+      "title": "Uterine Inversion",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/uterine-inversion"
+    },
+    {
+      "title": "Uterine Rupture",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/uterine-rupture"
+    },
+    {
+      "title": "Analgesia and Anesthesia for Labor and Delivery",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/analgesia-and-anesthesia-for-labor-and-delivery"
+    },
+    {
+      "title": "Cesarean Delivery",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/cesarean-delivery"
+    },
+    {
+      "title": "Fetal Monitoring During Labor and Delivery",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/fetal-monitoring-during-labor-and-delivery"
+    },
+    {
+      "title": "Induction of Labor",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/induction-of-labor"
+    },
+    {
+      "title": "Management of Normal Labor",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/management-of-normal-labor"
+    },
+    {
+      "title": "Management of Spontaneous Vaginal Delivery",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/management-of-spontaneous-vaginal-delivery"
+    },
+    {
+      "title": "Operative Vaginal Delivery",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/operative-vaginal-delivery"
+    },
+    {
+      "title": "Protracted or Arrested Labor",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/labor-and-delivery/protracted-or-arrested-labor"
+    },
+    {
+      "title": "Menopause",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/menopause/menopause"
+    },
+    {
+      "title": "Adnexal Torsion",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/miscellaneous-gynecologic-disorders/adnexal-torsion"
+    },
+    {
+      "title": "Bartholin Gland Cyst and Bartholin Gland Abscess",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/miscellaneous-gynecologic-disorders/bartholin-gland-cyst-and-bartholin-gland-abscess"
+    },
+    {
+      "title": "Benign Adnexal Masses",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/miscellaneous-gynecologic-disorders/benign-adnexal-masses"
+    },
+    {
+      "title": "Cervical Polyps",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/miscellaneous-gynecologic-disorders/cervical-polyps"
+    },
+    {
+      "title": "Cervical Stenosis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/miscellaneous-gynecologic-disorders/cervical-stenosis"
+    },
+    {
+      "title": "Skene Gland Cyst",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/miscellaneous-gynecologic-disorders/skene-gland-cyst"
+    },
+    {
+      "title": "Uterine Adenomyosis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/miscellaneous-gynecologic-disorders/uterine-adenomyosis"
+    },
+    {
+      "title": "Vulvar Inclusion and Epidermal Cysts",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/miscellaneous-gynecologic-disorders/vulvar-inclusion-and-epidermal-cysts"
+    },
+    {
+      "title": "Anterior and Posterior Vaginal Wall Prolapse",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pelvic-organ-prolapse-pop/anterior-and-posterior-vaginal-wall-prolapse"
+    },
+    {
+      "title": "Overview of Pelvic Organ Prolapse (POP)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pelvic-organ-prolapse-pop/overview-of-pelvic-organ-prolapse-pop"
+    },
+    {
+      "title": "Uterine and Apical Prolapse",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pelvic-organ-prolapse-pop/uterine-and-apical-prolapse"
+    },
+    {
+      "title": "Mastitis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/mastitis"
+    },
+    {
+      "title": "Postpartum Care",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-care"
+    },
+    {
+      "title": "Postpartum Depression",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-depression"
+    },
+    {
+      "title": "Postpartum Endometritis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-endometritis"
+    },
+    {
+      "title": "Postpartum Pyelonephritis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-pyelonephritis"
+    },
+    {
+      "title": "Asthma in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/asthma-in-pregnancy"
+    },
+    {
+      "title": "Autoimmune Disorders in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/autoimmune-disorders-in-pregnancy"
+    },
+    {
+      "title": "Cancer in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/cancer-in-pregnancy"
+    },
+    {
+      "title": "COVID-19 During Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/covid-19-during-pregnancy"
+    },
+    {
+      "title": "Diabetes Mellitus in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/diabetes-mellitus-in-pregnancy"
+    },
+    {
+      "title": "Disorders Requiring Surgery During Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/disorders-requiring-surgery-during-pregnancy"
+    },
+    {
+      "title": "Heart Disease in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/heart-disease-in-pregnancy"
+    },
+    {
+      "title": "Hepatic Disorders in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/hepatic-disorders-in-pregnancy"
+    },
+    {
+      "title": "Hypertension in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/hypertension-in-pregnancy"
+    },
+    {
+      "title": "Renal Insufficiency in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/renal-insufficiency-in-pregnancy"
+    },
+    {
+      "title": "Seizure Disorders in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/seizure-disorders-in-pregnancy"
+    },
+    {
+      "title": "Thyroid Disorders in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/thyroid-disorders-in-pregnancy"
+    },
+    {
+      "title": "Noninvasive Prenatal Fetal Screening Tests",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/prenatal-genetic-counseling-and-evaluation/noninvasive-prenatal-fetal-screening-tests"
+    },
+    {
+      "title": "Preconception or Prenatal Carrier Testing of Parents",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/prenatal-genetic-counseling-and-evaluation/preconception-or-prenatal-carrier-testing-of-parents"
+    },
+    {
+      "title": "Prenatal Genetic Counseling",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/prenatal-genetic-counseling-and-evaluation/prenatal-genetic-counseling"
+    },
+    {
+      "title": "Procedures for Prenatal Genetic Diagnosis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/prenatal-genetic-counseling-and-evaluation/procedures-for-prenatal-genetic-diagnosis"
+    },
+    {
+      "title": "Lower-Extremity Edema During Late Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-during-pregnancy/lower-extremity-edema-during-late-pregnancy"
+    },
+    {
+      "title": "Nausea and Vomiting During Early Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-during-pregnancy/nausea-and-vomiting-during-early-pregnancy"
+    },
+    {
+      "title": "Pelvic Pain During Early Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-during-pregnancy/pelvic-pain-during-early-pregnancy"
+    },
+    {
+      "title": "Vaginal Bleeding During Early Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-during-pregnancy/vaginal-bleeding-during-early-pregnancy"
+    },
+    {
+      "title": "Vaginal Bleeding During Late Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-during-pregnancy/vaginal-bleeding-during-late-pregnancy"
+    },
+    {
+      "title": "Female Pelvic Mass",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-of-gynecologic-disorders/female-pelvic-mass"
+    },
+    {
+      "title": "Female Pelvic Mass in Children",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-of-gynecologic-disorders/female-pelvic-mass-in-children"
+    },
+    {
+      "title": "Female Pelvic Pain",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-of-gynecologic-disorders/female-pelvic-pain"
+    },
+    {
+      "title": "Vaginal Bleeding",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-of-gynecologic-disorders/vaginal-bleeding"
+    },
+    {
+      "title": "Vaginal Bleeding in Children",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-of-gynecologic-disorders/vaginal-bleeding-in-children"
+    },
+    {
+      "title": "Vulvovaginal Pruritus or Vaginal Discharge",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-of-gynecologic-disorders/vulvovaginal-pruritus-or-vaginal-discharge"
+    },
+    {
+      "title": "Vulvovaginal Pruritus or Vaginal Discharge in Children",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/symptoms-of-gynecologic-disorders/vulvovaginal-pruritus-or-vaginal-discharge-in-children"
+    },
+    {
+      "title": "Cervical Leiomyomas",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/uterine-fibroids/cervical-leiomyomas"
+    },
+    {
+      "title": "Fibroids in Pregnancy",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/uterine-fibroids/fibroids-in-pregnancy"
+    },
+    {
+      "title": "Uterine Fibroids",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/uterine-fibroids/uterine-fibroids"
+    },
+    {
+      "title": "Bacterial Vaginosis (BV)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/bacterial-vaginosis-bv"
+    },
+    {
+      "title": "Candidal Vaginitis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/candidal-vaginitis"
+    },
+    {
+      "title": "Cervicitis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/cervicitis"
+    },
+    {
+      "title": "Inflammatory Vaginitis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/inflammatory-vaginitis"
+    },
+    {
+      "title": "Overview of Vaginitis",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/overview-of-vaginitis"
+    },
+    {
+      "title": "Pelvic Inflammatory Disease (PID)",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/vaginitis-cervicitis-and-pelvic-inflammatory-disease/pelvic-inflammatory-disease-pid"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "source": "https://www.msdmanuals.com/professional/health-topics",
+  "count": 26,
+  "items": [
+    {
+      "title": "Allergy and Immunology",
+      "url": "https://www.msdmanuals.com/professional/immunology-allergic-disorders"
+    },
+    {
+      "title": "Cardiology",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders"
+    },
+    {
+      "title": "Clinical Pharmacology",
+      "url": "https://www.msdmanuals.com/professional/clinical-pharmacology"
+    },
+    {
+      "title": "Critical Care Medicine",
+      "url": "https://www.msdmanuals.com/professional/critical-care-medicine"
+    },
+    {
+      "title": "Dentistry",
+      "url": "https://www.msdmanuals.com/professional/dental-disorders"
+    },
+    {
+      "title": "Dermatology",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders"
+    },
+    {
+      "title": "Endocrinology",
+      "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders"
+    },
+    {
+      "title": "Gastroenterology",
+      "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders"
+    },
+    {
+      "title": "Geriatrics",
+      "url": "https://www.msdmanuals.com/professional/geriatrics"
+    },
+    {
+      "title": "Gynecology and Obstetrics",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics"
+    },
+    {
+      "title": "Hematology",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology"
+    },
+    {
+      "title": "Hepatology",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders"
+    },
+    {
+      "title": "Infectious Disease",
+      "url": "https://www.msdmanuals.com/professional/infectious-diseases"
+    },
+    {
+      "title": "Injuries; Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning"
+    },
+    {
+      "title": "Nephrology",
+      "url": "https://www.msdmanuals.com/professional/nephrology"
+    },
+    {
+      "title": "Neurology",
+      "url": "https://www.msdmanuals.com/professional/neurologic-disorders"
+    },
+    {
+      "title": "Nutrition",
+      "url": "https://www.msdmanuals.com/professional/nutritional-disorders"
+    },
+    {
+      "title": "Oncology",
+      "url": "https://www.msdmanuals.com/professional/oncology"
+    },
+    {
+      "title": "Ophthalmology",
+      "url": "https://www.msdmanuals.com/professional/eye-disorders"
+    },
+    {
+      "title": "Otolaryngology",
+      "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders"
+    },
+    {
+      "title": "Pediatrics",
+      "url": "https://www.msdmanuals.com/professional/pediatrics"
+    },
+    {
+      "title": "Psychiatry",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders"
+    },
+    {
+      "title": "Pulmonology",
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders"
+    },
+    {
+      "title": "Rheumatology and Orthopedics",
+      "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders"
+    },
+    {
+      "title": "Special Subjects",
+      "url": "https://www.msdmanuals.com/professional/special-subjects"
+    },
+    {
+      "title": "Urology",
+      "url": "https://www.msdmanuals.com/professional/genitourinary-disorders"
+    }
+  ]
+}

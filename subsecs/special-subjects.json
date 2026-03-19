@@ -1,0 +1,632 @@
+{
+  "source": "https://www.msdmanuals.com/professional/special-subjects",
+  "page_title": "",
+  "expanded_controls_clicked": 0,
+  "count": 156,
+  "items": [
+    {
+      "title": "Perioperative Management",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/care-of-the-surgical-patient/perioperative-management"
+    },
+    {
+      "title": "Postoperative Care",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/care-of-the-surgical-patient/postoperative-care"
+    },
+    {
+      "title": "Preoperative Evaluation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/care-of-the-surgical-patient/preoperative-evaluation"
+    },
+    {
+      "title": "Prevention of Surgical Site Infection",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/care-of-the-surgical-patient/prevention-of-surgical-site-infection"
+    },
+    {
+      "title": "Chronic Fatigue Syndrome",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/chronic-fatigue-syndrome/chronic-fatigue-syndrome"
+    },
+    {
+      "title": "Clinical Decision-Making Strategies",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/clinical-decision-making-strategies"
+    },
+    {
+      "title": "Cognitive Errors in Clinical Decision Making",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/cognitive-errors-in-clinical-decision-making"
+    },
+    {
+      "title": "Economic Analyses in Clinical Decision Making",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/economic-analyses-in-clinical-decision-making"
+    },
+    {
+      "title": "Electronic Health Records (EHR) and Clinical Decision Support",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/electronic-health-records-ehr-and-clinical-decision-support"
+    },
+    {
+      "title": "Evidence-Based Medicine and Clinical Guidelines",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/evidence-based-medicine-and-clinical-guidelines"
+    },
+    {
+      "title": "Introduction to Clinical Decision Making",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/introduction-to-clinical-decision-making"
+    },
+    {
+      "title": "Understanding Medical Tests and Test Results",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/clinical-decision-making/understanding-medical-tests-and-test-results"
+    },
+    {
+      "title": "Apoaequorin",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/apoaequorin"
+    },
+    {
+      "title": "Ashwagandha",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/ashwagandha"
+    },
+    {
+      "title": "Astragalus",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/astragalus"
+    },
+    {
+      "title": "Bacopa",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/bacopa"
+    },
+    {
+      "title": "Black Cohosh",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/black-cohosh"
+    },
+    {
+      "title": "Cannabidiol (CBD)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/cannabidiol-cbd"
+    },
+    {
+      "title": "Chamomile",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/chamomile"
+    },
+    {
+      "title": "Chondroitin Sulfate",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/chondroitin-sulfate"
+    },
+    {
+      "title": "Chromium",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/chromium"
+    },
+    {
+      "title": "Coenzyme Q10 (CoQ10)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/coenzyme-q10-coq10"
+    },
+    {
+      "title": "Cranberry",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/cranberry"
+    },
+    {
+      "title": "Creatine",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/creatine"
+    },
+    {
+      "title": "Dehydroepiandrosterone (DHEA)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/dehydroepiandrosterone-dhea"
+    },
+    {
+      "title": "Echinacea",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/echinacea"
+    },
+    {
+      "title": "Feverfew",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/feverfew"
+    },
+    {
+      "title": "Fish Oil",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/fish-oil"
+    },
+    {
+      "title": "Garlic",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/garlic"
+    },
+    {
+      "title": "Ginger",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/ginger"
+    },
+    {
+      "title": "Ginkgo",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/ginkgo"
+    },
+    {
+      "title": "Ginseng",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/ginseng"
+    },
+    {
+      "title": "Glucosamine",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/glucosamine"
+    },
+    {
+      "title": "Goldenseal",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/goldenseal"
+    },
+    {
+      "title": "Green Tea",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/green-tea"
+    },
+    {
+      "title": "Holy Basil",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/holy-basil"
+    },
+    {
+      "title": "Intravenous Vitamin Therapy (Myers' Cocktail)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/intravenous-vitamin-therapy-myers-cocktail"
+    },
+    {
+      "title": "Kava",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/kava"
+    },
+    {
+      "title": "Licorice",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/licorice"
+    },
+    {
+      "title": "Melatonin",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/melatonin"
+    },
+    {
+      "title": "Milk Thistle",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/milk-thistle"
+    },
+    {
+      "title": "Overview of Dietary Supplements",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/overview-of-dietary-supplements"
+    },
+    {
+      "title": "Reishi",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/reishi"
+    },
+    {
+      "title": "Rhodiola",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/rhodiola"
+    },
+    {
+      "title": "S-Adenosyl-L-Methionine",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/s-adenosyl-l-methionine"
+    },
+    {
+      "title": "Saw Palmetto",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/saw-palmetto"
+    },
+    {
+      "title": "St. John’s Wort",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/st-john-s-wort"
+    },
+    {
+      "title": "Valerian",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/valerian"
+    },
+    {
+      "title": "Zinc Supplements",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/dietary-supplements/zinc-supplements"
+    },
+    {
+      "title": "Domestic Violence",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/domestic-violence-and-sexual-assault/domestic-violence"
+    },
+    {
+      "title": "Medical Examination of the Sexual Assault Victim",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/domestic-violence-and-sexual-assault/medical-examination-of-the-sexual-assault-victim"
+    },
+    {
+      "title": "Exercise in Older Adults",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/exercise/exercise-in-older-adults"
+    },
+    {
+      "title": "Overview of Exercise",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/exercise/overview-of-exercise"
+    },
+    {
+      "title": "Clinical Applications of Genetics",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/clinical-applications-of-genetics"
+    },
+    {
+      "title": "DNA Variants and Mutations",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/dna-variants-and-mutations"
+    },
+    {
+      "title": "Ethical Controversies in Genetics",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/ethical-controversies-in-genetics"
+    },
+    {
+      "title": "Factors Affecting Gene Expression",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/factors-affecting-gene-expression"
+    },
+    {
+      "title": "Genetic Diagnostic Technologies",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/genetic-diagnostic-technologies"
+    },
+    {
+      "title": "Mitochondrial DNA Abnormalities",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/mitochondrial-dna-abnormalities"
+    },
+    {
+      "title": "Multifactorial (Complex) Inheritance",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/multifactorial-complex-inheritance"
+    },
+    {
+      "title": "Overview of Genetics",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/overview-of-genetics"
+    },
+    {
+      "title": "Single-Gene Defects",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/general-principles-of-medical-genetics/single-gene-defects"
+    },
+    {
+      "title": "Idiopathic Environmental Intolerance",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/idiopathic-environmental-intolerance/idiopathic-environmental-intolerance"
+    },
+    {
+      "title": "Alcohol Toxicity and Withdrawal",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/alcohol-toxicity-and-withdrawal"
+    },
+    {
+      "title": "Alcohol Use Disorder and Rehabilitation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/alcohol-use-disorder-and-rehabilitation"
+    },
+    {
+      "title": "Amphetamines",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/amphetamines"
+    },
+    {
+      "title": "Body Packing and Body Stuffing",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/body-packing-and-body-stuffing"
+    },
+    {
+      "title": "Cannabinoids, Synthetic",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/cannabinoids-synthetic"
+    },
+    {
+      "title": "Cathinones",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/cathinones"
+    },
+    {
+      "title": "Cocaine",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/cocaine"
+    },
+    {
+      "title": "Drug Testing",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/drug-testing"
+    },
+    {
+      "title": "Gamma Hydroxybutyrate",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/gamma-hydroxybutyrate"
+    },
+    {
+      "title": "Hallucinogens",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/hallucinogens"
+    },
+    {
+      "title": "Injection Drug Use",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/injection-drug-use"
+    },
+    {
+      "title": "Ketamine and Phencyclidine (PCP)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/ketamine-and-phencyclidine-pcp"
+    },
+    {
+      "title": "Korsakoff Psychosis",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/korsakoff-psychosis"
+    },
+    {
+      "title": "Marchiafava-Bignami Disease",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/marchiafava-bignami-disease"
+    },
+    {
+      "title": "Marijuana (Cannabis)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/marijuana-cannabis"
+    },
+    {
+      "title": "Methylenedioxymethamphetamine (MDMA)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/methylenedioxymethamphetamine-mdma"
+    },
+    {
+      "title": "Opioid Toxicity and Withdrawal",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/opioid-toxicity-and-withdrawal"
+    },
+    {
+      "title": "Opioid Use Disorder and Rehabilitation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/opioid-use-disorder-and-rehabilitation"
+    },
+    {
+      "title": "Other Commonly Abused Substances",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/other-commonly-abused-substances"
+    },
+    {
+      "title": "Sedatives",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/sedatives"
+    },
+    {
+      "title": "Vaping",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/vaping"
+    },
+    {
+      "title": "Volatile Nitrites",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/volatile-nitrites"
+    },
+    {
+      "title": "Volatile Solvents",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/volatile-solvents"
+    },
+    {
+      "title": "Wernicke Encephalopathy",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/wernicke-encephalopathy"
+    },
+    {
+      "title": "Acupuncture",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/acupuncture"
+    },
+    {
+      "title": "Ayurveda",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/ayurveda"
+    },
+    {
+      "title": "Biofeedback",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/biofeedback"
+    },
+    {
+      "title": "Chelation Therapy",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/chelation-therapy"
+    },
+    {
+      "title": "Chiropractic",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/chiropractic"
+    },
+    {
+      "title": "Cupping",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/cupping"
+    },
+    {
+      "title": "Diet Therapy",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/diet-therapy"
+    },
+    {
+      "title": "Guided Imagery",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/guided-imagery"
+    },
+    {
+      "title": "Homeopathy",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/homeopathy"
+    },
+    {
+      "title": "Hypnotherapy",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/hypnotherapy"
+    },
+    {
+      "title": "Magnets",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/magnets"
+    },
+    {
+      "title": "Massage Therapy",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/massage-therapy"
+    },
+    {
+      "title": "Meditation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/meditation"
+    },
+    {
+      "title": "Moxibustion",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/moxibustion"
+    },
+    {
+      "title": "Naturopathy",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/naturopathy"
+    },
+    {
+      "title": "Overview of Integrative, Complementary, and Alternative Medicine",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/overview-of-integrative-complementary-and-alternative-medicine"
+    },
+    {
+      "title": "Reflexology",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/reflexology"
+    },
+    {
+      "title": "Reiki",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/reiki"
+    },
+    {
+      "title": "Relaxation Techniques",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/relaxation-techniques"
+    },
+    {
+      "title": "Scraping",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/scraping"
+    },
+    {
+      "title": "Therapeutic Touch",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/therapeutic-touch"
+    },
+    {
+      "title": "Traditional Chinese Medicine",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/traditional-chinese-medicine"
+    },
+    {
+      "title": "Types of Complementary and Alternative Medicine",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/integrative-complementary-and-alternative-medicine/types-of-complementary-and-alternative-medicine"
+    },
+    {
+      "title": "Edema of the Residual Limb",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/edema-of-the-residual-limb"
+    },
+    {
+      "title": "Fitting the Prosthesis",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/fitting-the-prosthesis"
+    },
+    {
+      "title": "Loosening of the Prosthesis",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/loosening-of-the-prosthesis"
+    },
+    {
+      "title": "Options for Limb Prostheses",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/options-for-limb-prostheses"
+    },
+    {
+      "title": "Overview of Limb Prosthetics",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/overview-of-limb-prosthetics"
+    },
+    {
+      "title": "Pain in the Residual Limb",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/pain-in-the-residual-limb"
+    },
+    {
+      "title": "Preparing for a Limb Prosthesis",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/preparing-for-a-limb-prosthesis"
+    },
+    {
+      "title": "Prosthetic Components",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/prosthetic-components"
+    },
+    {
+      "title": "Skin Care of the Residual Limb",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/limb-prosthetics/skin-care-of-the-residual-limb"
+    },
+    {
+      "title": "Air Travel",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medical-aspects-of-travel/air-travel"
+    },
+    {
+      "title": "Foreign Travel",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medical-aspects-of-travel/foreign-travel"
+    },
+    {
+      "title": "Advance Directives",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/advance-directives"
+    },
+    {
+      "title": "Capacity (Competence) and Incapacity",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/capacity-competence-and-incapacity"
+    },
+    {
+      "title": "Confidentiality and HIPAA",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/confidentiality-and-hipaa"
+    },
+    {
+      "title": "Consent and Surrogate Decision Making",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/consent-and-surrogate-decision-making"
+    },
+    {
+      "title": "Do-Not-Resuscitate (DNR) Orders and Portable Medical Orders",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/do-not-resuscitate-dnr-orders-and-portable-medical-orders"
+    },
+    {
+      "title": "Informed Consent",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/informed-consent"
+    },
+    {
+      "title": "Medical Malpractice",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/medicolegal-issues/medical-malpractice"
+    },
+    {
+      "title": "Fatigue",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/nonspecific-symptoms/fatigue"
+    },
+    {
+      "title": "Involuntary Weight Loss",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/nonspecific-symptoms/involuntary-weight-loss"
+    },
+    {
+      "title": "Angiography",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/angiography"
+    },
+    {
+      "title": "Computed Tomography (CT)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/computed-tomography-ct"
+    },
+    {
+      "title": "Conventional Radiography",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/conventional-radiography"
+    },
+    {
+      "title": "Magnetic Resonance Imaging (MRI)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/magnetic-resonance-imaging-mri"
+    },
+    {
+      "title": "Mammography",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/mammography"
+    },
+    {
+      "title": "Positron Emission Tomography (PET)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/positron-emission-tomography-pet"
+    },
+    {
+      "title": "Radiographic Contrast Agents and Contrast Reactions",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radiographic-contrast-agents-and-contrast-reactions"
+    },
+    {
+      "title": "Radionuclide Scanning",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/radionuclide-scanning"
+    },
+    {
+      "title": "Risks of Medical Radiation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/risks-of-medical-radiation"
+    },
+    {
+      "title": "Ultrasound",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/principles-of-radiologic-imaging/ultrasound"
+    },
+    {
+      "title": "Cardiovascular Rehabilitation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/cardiovascular-rehabilitation"
+    },
+    {
+      "title": "Hip Surgery Rehabilitation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/hip-surgery-rehabilitation"
+    },
+    {
+      "title": "Leg Amputation Rehabilitation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/leg-amputation-rehabilitation"
+    },
+    {
+      "title": "Occupational Therapy (OT)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/occupational-therapy-ot"
+    },
+    {
+      "title": "Overview of Rehabilitation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/overview-of-rehabilitation"
+    },
+    {
+      "title": "Physical Therapy (PT)",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/physical-therapy-pt"
+    },
+    {
+      "title": "Rehabilitation for Other Disorders",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/rehabilitation-for-other-disorders"
+    },
+    {
+      "title": "Rehabilitative Measures for Treatment of Pain and Inflammation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/rehabilitative-measures-for-treatment-of-pain-and-inflammation"
+    },
+    {
+      "title": "Speech Therapy",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/speech-therapy"
+    },
+    {
+      "title": "Stroke Rehabilitation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/stroke-rehabilitation"
+    },
+    {
+      "title": "Therapeutic and Assistive Devices",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/rehabilitation/therapeutic-and-assistive-devices"
+    },
+    {
+      "title": "Sexuality",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/sexuality/sexuality"
+    },
+    {
+      "title": "Symptom Relief for the Dying Patient",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/the-dying-patient/symptom-relief-for-the-dying-patient"
+    },
+    {
+      "title": "The Dying Patient",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/the-dying-patient/the-dying-patient"
+    },
+    {
+      "title": "Smoking and Other Tobacco Use",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/tobacco-use/smoking-and-other-tobacco-use"
+    },
+    {
+      "title": "Smoking Cessation",
+      "url": "https://www.msdmanuals.com/professional/special-subjects/tobacco-use/smoking-cessation"
+    }
+  ]
+}

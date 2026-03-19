@@ -1,0 +1,500 @@
+{
+  "source": "https://www.msdmanuals.com/professional/dermatologic-disorders",
+  "page_title": "",
+  "expanded_controls_clicked": 0,
+  "count": 123,
+  "items": [
+    {
+      "title": "Acne Vulgaris",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/acne-and-related-disorders/acne-vulgaris"
+    },
+    {
+      "title": "Hidradenitis Suppurativa",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/acne-and-related-disorders/hidradenitis-suppurativa"
+    },
+    {
+      "title": "Perioral Dermatitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/acne-and-related-disorders/perioral-dermatitis"
+    },
+    {
+      "title": "Rosacea",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/acne-and-related-disorders/rosacea"
+    },
+    {
+      "title": "Description of Skin Lesions",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/description-of-skin-lesions"
+    },
+    {
+      "title": "Diagnostic Tests for Skin Disorders",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/diagnostic-tests-for-skin-disorders"
+    },
+    {
+      "title": "Evaluation of the Dermatologic Patient",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/evaluation-of-the-dermatologic-patient"
+    },
+    {
+      "title": "Itching",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/itching"
+    },
+    {
+      "title": "Skin Manifestations of Internal Disease",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/skin-manifestations-of-internal-disease"
+    },
+    {
+      "title": "Urticaria",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/approach-to-the-dermatologic-patient/urticaria"
+    },
+    {
+      "title": "Cellulitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/cellulitis"
+    },
+    {
+      "title": "Cutaneous Abscess",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/cutaneous-abscess"
+    },
+    {
+      "title": "Erysipelas",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/erysipelas"
+    },
+    {
+      "title": "Erythrasma",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/erythrasma"
+    },
+    {
+      "title": "Folliculitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/folliculitis"
+    },
+    {
+      "title": "Furuncles and Carbuncles",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/furuncles-and-carbuncles"
+    },
+    {
+      "title": "Impetigo and Ecthyma",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/impetigo-and-ecthyma"
+    },
+    {
+      "title": "Lymphadenitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/lymphadenitis"
+    },
+    {
+      "title": "Lymphangitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/lymphangitis"
+    },
+    {
+      "title": "Necrotizing Soft-Tissue Infection",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/necrotizing-soft-tissue-infection"
+    },
+    {
+      "title": "Overview of Bacterial Skin Infections",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/overview-of-bacterial-skin-infections"
+    },
+    {
+      "title": "Staphylococcal Scalded Skin Syndrome",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bacterial-skin-infections/staphylococcal-scalded-skin-syndrome"
+    },
+    {
+      "title": "Atypical Nevi (Moles)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/atypical-nevi-moles"
+    },
+    {
+      "title": "Capillary Malformations",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/capillary-malformations"
+    },
+    {
+      "title": "Cherry Angiomas",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/cherry-angiomas"
+    },
+    {
+      "title": "Cutaneous Cysts",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/cutaneous-cysts"
+    },
+    {
+      "title": "Dermatofibromas",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/dermatofibromas"
+    },
+    {
+      "title": "Infantile Hemangiomas",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/infantile-hemangiomas"
+    },
+    {
+      "title": "Keloids",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/keloids"
+    },
+    {
+      "title": "Lipomas",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/lipomas"
+    },
+    {
+      "title": "Lymphatic Malformations",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/lymphatic-malformations"
+    },
+    {
+      "title": "Nevi (Moles)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/nevi-moles"
+    },
+    {
+      "title": "Nevus Araneus",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/nevus-araneus"
+    },
+    {
+      "title": "Pyogenic Granulomas",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/pyogenic-granulomas"
+    },
+    {
+      "title": "Seborrheic Keratoses",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/seborrheic-keratoses"
+    },
+    {
+      "title": "Skin Tags",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/skin-tags"
+    },
+    {
+      "title": "Vascular Lesions of the Skin",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/benign-skin-tumors-growths-and-vascular-lesions/vascular-lesions-of-the-skin"
+    },
+    {
+      "title": "Bullous Pemphigoid",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/bullous-pemphigoid"
+    },
+    {
+      "title": "Dermatitis Herpetiformis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/dermatitis-herpetiformis"
+    },
+    {
+      "title": "Epidermolysis Bullosa",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/epidermolysis-bullosa"
+    },
+    {
+      "title": "Epidermolysis Bullosa Acquisita",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/epidermolysis-bullosa-acquisita"
+    },
+    {
+      "title": "Introduction to Bullous Diseases",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/introduction-to-bullous-diseases"
+    },
+    {
+      "title": "Linear Immunoglobulin A (IgA) Disease",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/linear-immunoglobulin-a-iga-disease"
+    },
+    {
+      "title": "Mucous Membrane Pemphigoid",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/mucous-membrane-pemphigoid"
+    },
+    {
+      "title": "Pemphigus Foliaceus",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/pemphigus-foliaceus"
+    },
+    {
+      "title": "Pemphigus Vulgaris",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/bullous-diseases/pemphigus-vulgaris"
+    },
+    {
+      "title": "Calluses and Corns",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/cornification-disorders/calluses-and-corns"
+    },
+    {
+      "title": "Ichthyosis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/cornification-disorders/ichthyosis"
+    },
+    {
+      "title": "Keratosis Pilaris",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/cornification-disorders/keratosis-pilaris"
+    },
+    {
+      "title": "Palmoplantar Keratodermas",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/cornification-disorders/palmoplantar-keratodermas"
+    },
+    {
+      "title": "Xeroderma",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/cornification-disorders/xeroderma"
+    },
+    {
+      "title": "Atopic Dermatitis (Eczema)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/atopic-dermatitis-eczema"
+    },
+    {
+      "title": "Contact Dermatitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/contact-dermatitis"
+    },
+    {
+      "title": "Definition of Dermatitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/definition-of-dermatitis"
+    },
+    {
+      "title": "Erythroderma",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/erythroderma"
+    },
+    {
+      "title": "Hand and Foot Dermatitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/hand-and-foot-dermatitis"
+    },
+    {
+      "title": "Lichen Simplex Chronicus",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/lichen-simplex-chronicus"
+    },
+    {
+      "title": "Nummular Dermatitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/nummular-dermatitis"
+    },
+    {
+      "title": "Seborrheic Dermatitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/seborrheic-dermatitis"
+    },
+    {
+      "title": "Stasis Dermatitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/dermatitis/stasis-dermatitis"
+    },
+    {
+      "title": "Candidiasis (Mucocutaneous)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/candidiasis-mucocutaneous"
+    },
+    {
+      "title": "Dermatophytid Reaction",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/dermatophytid-reaction"
+    },
+    {
+      "title": "Intertrigo",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/intertrigo"
+    },
+    {
+      "title": "Overview of Dermatophytoses",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/overview-of-dermatophytoses"
+    },
+    {
+      "title": "Tinea Barbae (Barber's Itch)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-barbae-barber-s-itch"
+    },
+    {
+      "title": "Tinea Capitis (Scalp Ringworm)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-capitis-scalp-ringworm"
+    },
+    {
+      "title": "Tinea Corporis (Body Ringworm)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-corporis-body-ringworm"
+    },
+    {
+      "title": "Tinea Cruris (Jock Itch)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-cruris-jock-itch"
+    },
+    {
+      "title": "Tinea Pedis (Athlete's Foot)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-pedis-athlete-s-foot"
+    },
+    {
+      "title": "Tinea Versicolor",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/fungal-skin-infections/tinea-versicolor"
+    },
+    {
+      "title": "Alopecia",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hair-disorders/alopecia"
+    },
+    {
+      "title": "Alopecia Areata",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hair-disorders/alopecia-areata"
+    },
+    {
+      "title": "Hirsutism and Hypertrichosis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hair-disorders/hirsutism-and-hypertrichosis"
+    },
+    {
+      "title": "Pseudofolliculitis Barbae",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hair-disorders/pseudofolliculitis-barbae"
+    },
+    {
+      "title": "Acute Febrile Neutrophilic Dermatosis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/acute-febrile-neutrophilic-dermatosis"
+    },
+    {
+      "title": "Drug Eruptions and Reactions",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/drug-eruptions-and-reactions"
+    },
+    {
+      "title": "Erythema Multiforme",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/erythema-multiforme"
+    },
+    {
+      "title": "Erythema Nodosum",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/erythema-nodosum"
+    },
+    {
+      "title": "Granuloma Annulare",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/granuloma-annulare"
+    },
+    {
+      "title": "Introduction to Hypersensitivity and Reactive Skin Disorders",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/introduction-to-hypersensitivity-and-reactive-skin-disorders"
+    },
+    {
+      "title": "Panniculitis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/panniculitis"
+    },
+    {
+      "title": "Pyoderma Gangrenosum",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/pyoderma-gangrenosum"
+    },
+    {
+      "title": "Stevens-Johnson Syndrome (SJS) and Toxic Epidermal Necrolysis (TEN)",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/stevens-johnson-syndrome-sjs-and-toxic-epidermal-necrolysis-ten"
+    },
+    {
+      "title": "Acute Paronychia",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/acute-paronychia"
+    },
+    {
+      "title": "Chronic Paronychia",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/chronic-paronychia"
+    },
+    {
+      "title": "Ingrown Toenail",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/ingrown-toenail"
+    },
+    {
+      "title": "Nail Dystrophies",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/nail-dystrophies"
+    },
+    {
+      "title": "Nail Trauma",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/nail-trauma"
+    },
+    {
+      "title": "Onychomycosis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/onychomycosis"
+    },
+    {
+      "title": "Overview of Nail Disorders",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/overview-of-nail-disorders"
+    },
+    {
+      "title": "Retronychia",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/nail-disorders/retronychia"
+    },
+    {
+      "title": "Bedbugs",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/bedbugs"
+    },
+    {
+      "title": "Cutaneous Larva Migrans",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/cutaneous-larva-migrans"
+    },
+    {
+      "title": "Cutaneous Myiasis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/cutaneous-myiasis"
+    },
+    {
+      "title": "Delusional Parasitosis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/delusional-parasitosis"
+    },
+    {
+      "title": "Lice",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/lice"
+    },
+    {
+      "title": "Scabies",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/scabies"
+    },
+    {
+      "title": "Albinism",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/pigmentation-disorders/albinism"
+    },
+    {
+      "title": "Hyperpigmentation",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/pigmentation-disorders/hyperpigmentation"
+    },
+    {
+      "title": "Overview of Pigmentation Disorders",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/pigmentation-disorders/overview-of-pigmentation-disorders"
+    },
+    {
+      "title": "Vitiligo",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/pigmentation-disorders/vitiligo"
+    },
+    {
+      "title": "Pressure Injury",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/pressure-injury/pressure-injuries"
+    },
+    {
+      "title": "Principles of Topical Dermatologic Therapy",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/principles-of-topical-dermatologic-therapy/principles-of-topical-dermatologic-therapy"
+    },
+    {
+      "title": "Lichen Planus",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/psoriasis-and-other-papulosquamous-disorders/lichen-planus"
+    },
+    {
+      "title": "Lichen Sclerosus",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/psoriasis-and-other-papulosquamous-disorders/lichen-sclerosus"
+    },
+    {
+      "title": "Parapsoriasis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/psoriasis-and-other-papulosquamous-disorders/parapsoriasis"
+    },
+    {
+      "title": "Pityriasis Lichenoides",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/psoriasis-and-other-papulosquamous-disorders/pityriasis-lichenoides"
+    },
+    {
+      "title": "Pityriasis Rosea",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/psoriasis-and-other-papulosquamous-disorders/pityriasis-rosea"
+    },
+    {
+      "title": "Pityriasis Rubra Pilaris",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/psoriasis-and-other-papulosquamous-disorders/pityriasis-rubra-pilaris"
+    },
+    {
+      "title": "Psoriasis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/psoriasis-and-other-papulosquamous-disorders/psoriasis"
+    },
+    {
+      "title": "Actinic Keratoses",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/reactions-to-sunlight/actinic-keratoses"
+    },
+    {
+      "title": "Chronic Effects of Sunlight",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/reactions-to-sunlight/chronic-effects-of-sunlight"
+    },
+    {
+      "title": "Overview of Effects of Sunlight",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/reactions-to-sunlight/overview-of-effects-of-sunlight"
+    },
+    {
+      "title": "Photosensitivity",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/reactions-to-sunlight/photosensitivity"
+    },
+    {
+      "title": "Sunburn",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/reactions-to-sunlight/sunburn"
+    },
+    {
+      "title": "Bromhidrosis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/sweating-disorders/bromhidrosis"
+    },
+    {
+      "title": "Hyperhidrosis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/sweating-disorders/hyperhidrosis"
+    },
+    {
+      "title": "Hypohidrosis",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/sweating-disorders/hypohidrosis"
+    },
+    {
+      "title": "Introduction to Sweating Disorders",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/sweating-disorders/introduction-to-sweating-disorders"
+    },
+    {
+      "title": "Miliaria",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/sweating-disorders/miliaria"
+    },
+    {
+      "title": "Molluscum Contagiosum",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/viral-skin-diseases/molluscum-contagiosum"
+    },
+    {
+      "title": "Warts",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/viral-skin-diseases/warts"
+    },
+    {
+      "title": "Zoonotic Skin Diseases",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/viral-skin-diseases/zoonotic-skin-diseases"
+    }
+  ]
+}

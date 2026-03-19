@@ -1,0 +1,240 @@
+{
+  "source": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders",
+  "page_title": "",
+  "expanded_controls_clicked": 0,
+  "count": 58,
+  "items": [
+    {
+      "title": "Alcohol-Related Liver Disease",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/alcohol-related-liver-disease/alcohol-related-liver-disease"
+    },
+    {
+      "title": "Acute Liver Failure",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/acute-liver-failure"
+    },
+    {
+      "title": "Ascites",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/ascites"
+    },
+    {
+      "title": "Evaluation of the Patient With a Liver Disorder",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/evaluation-of-the-patient-with-a-liver-disorder"
+    },
+    {
+      "title": "Inborn Metabolic Disorders Causing Hyperbilirubinemia",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/inborn-metabolic-disorders-causing-hyperbilirubinemia"
+    },
+    {
+      "title": "Jaundice",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/jaundice"
+    },
+    {
+      "title": "Liver Structure and Function",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/liver-structure-and-function"
+    },
+    {
+      "title": "Metabolic Dysfunction–Associated Liver Disease (MASLD)",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/metabolic-dysfunction-associated-liver-disease-masld"
+    },
+    {
+      "title": "Portal Hypertension",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portal-hypertension"
+    },
+    {
+      "title": "Portosystemic Encephalopathy",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/portosystemic-encephalopathy"
+    },
+    {
+      "title": "Postoperative Liver Dysfunction",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/postoperative-liver-dysfunction"
+    },
+    {
+      "title": "Spontaneous Bacterial Peritonitis (SBP)",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/spontaneous-bacterial-peritonitis-sbp"
+    },
+    {
+      "title": "Systemic Abnormalities in Liver Disease",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/systemic-abnormalities-in-liver-disease"
+    },
+    {
+      "title": "The Asymptomatic Patient With Abnormal Liver Test Results",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/approach-to-the-patient-with-liver-disease/the-asymptomatic-patient-with-abnormal-liver-test-results"
+    },
+    {
+      "title": "Effects of Liver Disease on Drug Metabolism",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/drugs-and-the-liver/effects-of-liver-disease-on-drug-metabolism"
+    },
+    {
+      "title": "Liver Injury Caused by Drugs",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/drugs-and-the-liver/liver-injury-caused-by-drugs"
+    },
+    {
+      "title": "Cirrhosis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/fibrosis-and-cirrhosis/cirrhosis"
+    },
+    {
+      "title": "Hepatic Fibrosis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/fibrosis-and-cirrhosis/hepatic-fibrosis"
+    },
+    {
+      "title": "Primary Biliary Cholangitis (PBC)",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/fibrosis-and-cirrhosis/primary-biliary-cholangitis-pbc"
+    },
+    {
+      "title": "Acalculous Biliary Pain",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acalculous-biliary-pain"
+    },
+    {
+      "title": "Acute Cholecystitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
+    },
+    {
+      "title": "Choledocholithiasis and Cholangitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/choledocholithiasis-and-cholangitis"
+    },
+    {
+      "title": "Cholelithiasis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/cholelithiasis"
+    },
+    {
+      "title": "Chronic Cholecystitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/chronic-cholecystitis"
+    },
+    {
+      "title": "HIV-related Cholangiopathy",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/hiv-related-cholangiopathy"
+    },
+    {
+      "title": "IgG4-Related Sclerosing Cholangitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/igg4-related-sclerosing-cholangitis"
+    },
+    {
+      "title": "Overview of Biliary Function",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/overview-of-biliary-function"
+    },
+    {
+      "title": "Postcholecystectomy Syndrome",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/postcholecystectomy-syndrome"
+    },
+    {
+      "title": "Primary Sclerosing Cholangitis (PSC)",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/primary-sclerosing-cholangitis-psc"
+    },
+    {
+      "title": "Sclerosing Cholangitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/sclerosing-cholangitis"
+    },
+    {
+      "title": "Tumors of the Gallbladder and Bile Ducts",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/tumors-of-the-gallbladder-and-bile-ducts"
+    },
+    {
+      "title": "Causes of Hepatitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/causes-of-hepatitis"
+    },
+    {
+      "title": "Fulminant Hepatitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/fulminant-hepatitis"
+    },
+    {
+      "title": "Hepatitis A",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/hepatitis-a"
+    },
+    {
+      "title": "Hepatitis B, Acute",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/hepatitis-b-acute"
+    },
+    {
+      "title": "Hepatitis B, Chronic",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/hepatitis-b-chronic"
+    },
+    {
+      "title": "Hepatitis C, Acute",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/hepatitis-c-acute"
+    },
+    {
+      "title": "Hepatitis C, Chronic",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/hepatitis-c-chronic"
+    },
+    {
+      "title": "Hepatitis D",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/hepatitis-d"
+    },
+    {
+      "title": "Hepatitis E",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/hepatitis-e"
+    },
+    {
+      "title": "Overview of Acute Viral Hepatitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-acute-viral-hepatitis"
+    },
+    {
+      "title": "Overview of Chronic Hepatitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/hepatitis/overview-of-chronic-hepatitis"
+    },
+    {
+      "title": "Benign Liver Tumors",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/liver-masses-and-granulomas/benign-liver-tumors"
+    },
+    {
+      "title": "Hepatic Cysts",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/liver-masses-and-granulomas/hepatic-cysts"
+    },
+    {
+      "title": "Hepatic Granulomas",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/liver-masses-and-granulomas/hepatic-granulomas"
+    },
+    {
+      "title": "Imaging Tests of the Liver and Gallbladder",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/testing-for-hepatic-and-biliary-disorders/imaging-tests-of-the-liver-and-gallbladder"
+    },
+    {
+      "title": "Laboratory Tests of the Liver and Gallbladder",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/testing-for-hepatic-and-biliary-disorders/laboratory-tests-of-the-liver-and-gallbladder"
+    },
+    {
+      "title": "Liver Biopsy",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/testing-for-hepatic-and-biliary-disorders/liver-biopsy"
+    },
+    {
+      "title": "Budd-Chiari Syndrome",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/budd-chiari-syndrome"
+    },
+    {
+      "title": "Congestive Hepatopathy",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/congestive-hepatopathy"
+    },
+    {
+      "title": "Hepatic Artery Aneurysms",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/hepatic-artery-aneurysms"
+    },
+    {
+      "title": "Hepatic Artery Occlusion",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/hepatic-artery-occlusion"
+    },
+    {
+      "title": "Ischemic Cholangiopathy",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/ischemic-cholangiopathy"
+    },
+    {
+      "title": "Ischemic Hepatitis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/ischemic-hepatitis"
+    },
+    {
+      "title": "Overview of Vascular Disorders of the Liver",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/overview-of-vascular-disorders-of-the-liver"
+    },
+    {
+      "title": "Peliosis Hepatis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/peliosis-hepatis"
+    },
+    {
+      "title": "Portal Vein Thrombosis",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/portal-vein-thrombosis"
+    },
+    {
+      "title": "Sinusoidal Obstruction Syndrome",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders/vascular-disorders-of-the-liver/sinusoidal-obstruction-syndrome"
+    }
+  ]
+}

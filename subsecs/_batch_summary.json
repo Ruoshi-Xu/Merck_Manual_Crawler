@@ -1,0 +1,270 @@
+{
+  "input": "/home/cvip/cbx/merck/sections_urls.json",
+  "script": "/home/cvip/cbx/merck/extract_subsecs_urls.py",
+  "output_dir": "/home/cvip/cbx/merck/subsecs",
+  "total_sections": 26,
+  "success_count": 26,
+  "failed_count": 0,
+  "results": [
+    {
+      "index": 1,
+      "title": "Allergy and Immunology",
+      "url": "https://www.msdmanuals.com/professional/immunology-allergic-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/immunology-allergic-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/immunology-allergic-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=43\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 2,
+      "title": "Cardiology",
+      "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/cardiovascular-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/cardiovascular-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=127\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 3,
+      "title": "Clinical Pharmacology",
+      "url": "https://www.msdmanuals.com/professional/clinical-pharmacology",
+      "output_file": "/home/cvip/cbx/merck/subsecs/clinical-pharmacology.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/clinical-pharmacology.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=20\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 4,
+      "title": "Critical Care Medicine",
+      "url": "https://www.msdmanuals.com/professional/critical-care-medicine",
+      "output_file": "/home/cvip/cbx/merck/subsecs/critical-care-medicine.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/critical-care-medicine.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=54\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 5,
+      "title": "Dentistry",
+      "url": "https://www.msdmanuals.com/professional/dental-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/dental-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/dental-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=46\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 6,
+      "title": "Dermatology",
+      "url": "https://www.msdmanuals.com/professional/dermatologic-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/dermatologic-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/dermatologic-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=123\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 7,
+      "title": "Endocrinology",
+      "url": "https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/endocrine-and-metabolic-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/endocrine-and-metabolic-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=54\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 8,
+      "title": "Gastroenterology",
+      "url": "https://www.msdmanuals.com/professional/gastrointestinal-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/gastrointestinal-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/gastrointestinal-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=111\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 9,
+      "title": "Geriatrics",
+      "url": "https://www.msdmanuals.com/professional/geriatrics",
+      "output_file": "/home/cvip/cbx/merck/subsecs/geriatrics.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/geriatrics.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=43\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 10,
+      "title": "Gynecology and Obstetrics",
+      "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics",
+      "output_file": "/home/cvip/cbx/merck/subsecs/gynecology-and-obstetrics.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/gynecology-and-obstetrics.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=149\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 11,
+      "title": "Hematology",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology",
+      "output_file": "/home/cvip/cbx/merck/subsecs/hematology-and-oncology.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/hematology-and-oncology.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=101\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 12,
+      "title": "Hepatology",
+      "url": "https://www.msdmanuals.com/professional/hepatic-and-biliary-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/hepatic-and-biliary-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/hepatic-and-biliary-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=58\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 13,
+      "title": "Infectious Disease",
+      "url": "https://www.msdmanuals.com/professional/infectious-diseases",
+      "output_file": "/home/cvip/cbx/merck/subsecs/infectious-diseases.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/infectious-diseases.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=265\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 14,
+      "title": "Injuries; Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning",
+      "output_file": "/home/cvip/cbx/merck/subsecs/injuries-poisoning.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/injuries-poisoning.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=222\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 15,
+      "title": "Nephrology",
+      "url": "https://www.msdmanuals.com/professional/nephrology",
+      "output_file": "/home/cvip/cbx/merck/subsecs/nephrology.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/nephrology.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=82\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 16,
+      "title": "Neurology",
+      "url": "https://www.msdmanuals.com/professional/neurologic-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/neurologic-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/neurologic-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=162\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 17,
+      "title": "Nutrition",
+      "url": "https://www.msdmanuals.com/professional/nutritional-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/nutritional-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/nutritional-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=52\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 18,
+      "title": "Oncology",
+      "url": "https://www.msdmanuals.com/professional/oncology",
+      "output_file": "/home/cvip/cbx/merck/subsecs/oncology.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/oncology.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=122\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 19,
+      "title": "Ophthalmology",
+      "url": "https://www.msdmanuals.com/professional/eye-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/eye-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/eye-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=83\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 20,
+      "title": "Otolaryngology",
+      "url": "https://www.msdmanuals.com/professional/ear-nose-and-throat-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/ear-nose-and-throat-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/ear-nose-and-throat-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=77\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 21,
+      "title": "Pediatrics",
+      "url": "https://www.msdmanuals.com/professional/pediatrics",
+      "output_file": "/home/cvip/cbx/merck/subsecs/pediatrics.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/pediatrics.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=354\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 22,
+      "title": "Psychiatry",
+      "url": "https://www.msdmanuals.com/professional/psychiatric-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/psychiatric-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/psychiatric-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=80\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 23,
+      "title": "Pulmonology",
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/pulmonary-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/pulmonary-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=99\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 24,
+      "title": "Rheumatology and Orthopedics",
+      "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/musculoskeletal-and-connective-tissue-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/musculoskeletal-and-connective-tissue-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=110\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 25,
+      "title": "Special Subjects",
+      "url": "https://www.msdmanuals.com/professional/special-subjects",
+      "output_file": "/home/cvip/cbx/merck/subsecs/special-subjects.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/special-subjects.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=156\n",
+      "stderr": "",
+      "status": "success"
+    },
+    {
+      "index": 26,
+      "title": "Urology",
+      "url": "https://www.msdmanuals.com/professional/genitourinary-disorders",
+      "output_file": "/home/cvip/cbx/merck/subsecs/genitourinary-disorders.json",
+      "returncode": 0,
+      "stdout": "[OK] wrote /home/cvip/cbx/merck/subsecs/genitourinary-disorders.json\n[INFO] expanded_controls_clicked=0\n[INFO] article_count=36\n",
+      "stderr": "",
+      "status": "success"
+    }
+  ]
+}

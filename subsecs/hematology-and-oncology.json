@@ -1,0 +1,412 @@
+{
+  "source": "https://www.msdmanuals.com/professional/hematology-and-oncology",
+  "page_title": "",
+  "expanded_controls_clicked": 0,
+  "count": 101,
+  "items": [
+    {
+      "title": "Amyloidosis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/amyloidosis/amyloidosis"
+    },
+    {
+      "title": "Anemia of Chronic Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/anemia-of-chronic-disease"
+    },
+    {
+      "title": "Anemia of Renal Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/anemia-of-renal-disease"
+    },
+    {
+      "title": "Aplastic Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/aplastic-anemia"
+    },
+    {
+      "title": "Iron Deficiency Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+    },
+    {
+      "title": "Megaloblastic Macrocytic Anemias",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/megaloblastic-macrocytic-anemias"
+    },
+    {
+      "title": "Myelodysplasia and Iron-Transport Deficiency Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/myelodysplasia-and-iron-transport-deficiency-anemia"
+    },
+    {
+      "title": "Myelophthisic Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/myelophthisic-anemia"
+    },
+    {
+      "title": "Overview of Decreased Erythropoiesis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/overview-of-decreased-erythropoiesis"
+    },
+    {
+      "title": "Pure Red Blood Cell Aplasia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/pure-red-blood-cell-aplasia"
+    },
+    {
+      "title": "Sideroblastic Anemias",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/sideroblastic-anemias"
+    },
+    {
+      "title": "Autoimmune Hemolytic Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/autoimmune-hemolytic-anemia"
+    },
+    {
+      "title": "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/glucose-6-phosphate-dehydrogenase-g6pd-deficiency"
+    },
+    {
+      "title": "Glycolytic Pathway Defects",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/glycolytic-pathway-defects"
+    },
+    {
+      "title": "Hemoglobin C Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-c-disease"
+    },
+    {
+      "title": "Hemoglobin E Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-e-disease"
+    },
+    {
+      "title": "Hemoglobin S–Beta-Thalassemia Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-s-beta-thalassemia-disease"
+    },
+    {
+      "title": "Hemoglobin S-C Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hemoglobin-s-c-disease"
+    },
+    {
+      "title": "Hereditary Spherocytosis and Hereditary Elliptocytosis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hereditary-spherocytosis-and-hereditary-elliptocytosis"
+    },
+    {
+      "title": "Microangiopathic Hemolytic Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/microangiopathic-hemolytic-anemia"
+    },
+    {
+      "title": "Overview of Hemoglobinopathies",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/overview-of-hemoglobinopathies"
+    },
+    {
+      "title": "Overview of Hemolytic Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/overview-of-hemolytic-anemia"
+    },
+    {
+      "title": "Paroxysmal Nocturnal Hemoglobinuria (PNH)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/paroxysmal-nocturnal-hemoglobinuria-pnh"
+    },
+    {
+      "title": "Sickle Cell Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/sickle-cell-disease"
+    },
+    {
+      "title": "Stomatocytosis and Anemia Caused by Hypophosphatemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/stomatocytosis-and-anemia-caused-by-hypophosphatemia"
+    },
+    {
+      "title": "Thalassemias",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/thalassemias"
+    },
+    {
+      "title": "Etiology of Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/etiology-of-anemia"
+    },
+    {
+      "title": "Evaluation of Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/evaluation-of-anemia"
+    },
+    {
+      "title": "Red Blood Cell Production",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/red-blood-cell-production"
+    },
+    {
+      "title": "Treatment of Anemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/approach-to-the-patient-with-anemia/treatment-of-anemia"
+    },
+    {
+      "title": "Dysproteinemias Causing Vascular Purpura",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/bleeding-due-to-abnormal-blood-vessels/dysproteinemias-causing-vascular-purpura"
+    },
+    {
+      "title": "Hereditary Hemorrhagic Telangiectasia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/bleeding-due-to-abnormal-blood-vessels/hereditary-hemorrhagic-telangiectasia"
+    },
+    {
+      "title": "Overview of Vascular Bleeding Disorders",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/bleeding-due-to-abnormal-blood-vessels/overview-of-vascular-bleeding-disorders"
+    },
+    {
+      "title": "Purpura Simplex",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/bleeding-due-to-abnormal-blood-vessels/purpura-simplex"
+    },
+    {
+      "title": "Senile Purpura",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/bleeding-due-to-abnormal-blood-vessels/senile-purpura"
+    },
+    {
+      "title": "Coagulation Disorders Caused by Circulating Anticoagulants",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/coagulation-disorders/coagulation-disorders-caused-by-circulating-anticoagulants"
+    },
+    {
+      "title": "Disseminated Intravascular Coagulation (DIC)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/coagulation-disorders/disseminated-intravascular-coagulation-dic"
+    },
+    {
+      "title": "Hemophilia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/coagulation-disorders/hemophilia"
+    },
+    {
+      "title": "Overview of Coagulation Disorders",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/coagulation-disorders/overview-of-coagulation-disorders"
+    },
+    {
+      "title": "Uncommon Hereditary Coagulation Disorders",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/coagulation-disorders/uncommon-hereditary-coagulation-disorders"
+    },
+    {
+      "title": "Eosinophil Production and Function",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/eosinophilic-disorders/eosinophil-production-and-function"
+    },
+    {
+      "title": "Eosinophilia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/eosinophilic-disorders/eosinophilia"
+    },
+    {
+      "title": "Hypereosinophilic Syndrome",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/eosinophilic-disorders/hypereosinophilic-syndrome"
+    },
+    {
+      "title": "Excessive Bleeding",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/hemostasis/excessive-bleeding"
+    },
+    {
+      "title": "Overview of Hemostasis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/hemostasis/overview-of-hemostasis"
+    },
+    {
+      "title": "Hemophagocytic Lymphohistiocytosis (HLH)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/histiocytic-syndromes/hemophagocytic-lymphohistiocytosis-hlh"
+    },
+    {
+      "title": "Juvenile Xanthogranuloma",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/histiocytic-syndromes/juvenile-xanthogranuloma"
+    },
+    {
+      "title": "Langerhans Cell Histiocytosis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/histiocytic-syndromes/langerhans-cell-histiocytosis"
+    },
+    {
+      "title": "Overview of Histiocytic Disorders",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/histiocytic-syndromes/overview-of-histiocytic-disorders"
+    },
+    {
+      "title": "Rosai-Dorfman Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/histiocytic-syndromes/rosai-dorfman-disease"
+    },
+    {
+      "title": "Hemosiderosis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/iron-overload/hemosiderosis"
+    },
+    {
+      "title": "Hereditary Hemochromatosis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/iron-overload/hereditary-hemochromatosis"
+    },
+    {
+      "title": "Overview of Iron Overload",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/iron-overload/overview-of-iron-overload"
+    },
+    {
+      "title": "Secondary Iron Overload",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/iron-overload/secondary-iron-overload"
+    },
+    {
+      "title": "Lymphocytopenia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/leukopenias/lymphocytopenia"
+    },
+    {
+      "title": "Monocytopenia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/leukopenias/monocytopenia"
+    },
+    {
+      "title": "Neutropenia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/leukopenias/neutropenia"
+    },
+    {
+      "title": "Overview of Leukopenias",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/leukopenias/overview-of-leukopenias"
+    },
+    {
+      "title": "Essential Thrombocythemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/myeloproliferative-disorders/essential-thrombocythemia"
+    },
+    {
+      "title": "Overview of Myeloproliferative Neoplasms",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/myeloproliferative-disorders/overview-of-myeloproliferative-neoplasms"
+    },
+    {
+      "title": "Polycythemia Vera",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/myeloproliferative-disorders/polycythemia-vera"
+    },
+    {
+      "title": "Primary Myelofibrosis (PMF)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/myeloproliferative-disorders/primary-myelofibrosis-pmf"
+    },
+    {
+      "title": "Reactive Thrombocytosis (Secondary Thrombocythemia)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/myeloproliferative-disorders/reactive-thrombocytosis-secondary-thrombocythemia"
+    },
+    {
+      "title": "Secondary Erythrocytosis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/myeloproliferative-disorders/secondary-erythrocytosis"
+    },
+    {
+      "title": "Heavy Chain Diseases",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/heavy-chain-diseases"
+    },
+    {
+      "title": "Macroglobulinemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/macroglobulinemia"
+    },
+    {
+      "title": "Monoclonal Gammopathy of Undetermined Significance (MGUS)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/monoclonal-gammopathy-of-undetermined-significance-mgus"
+    },
+    {
+      "title": "Multiple Myeloma",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/multiple-myeloma"
+    },
+    {
+      "title": "Overview of Plasma Cell Disorders",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/plasma-cell-disorders/overview-of-plasma-cell-disorders"
+    },
+    {
+      "title": "Hypersplenism",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/spleen-disorders/hypersplenism"
+    },
+    {
+      "title": "Overview of the Spleen",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/spleen-disorders/overview-of-the-spleen"
+    },
+    {
+      "title": "Splenomegaly",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/spleen-disorders/splenomegaly"
+    },
+    {
+      "title": "Acute Porphyrias",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/the-porphyrias/acute-porphyrias"
+    },
+    {
+      "title": "Erythropoietic Protoporphyria and X-linked Protoporphyria",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/the-porphyrias/erythropoietic-protoporphyria-and-x-linked-protoporphyria"
+    },
+    {
+      "title": "Overview of Cutaneous Porphyrias",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/the-porphyrias/overview-of-cutaneous-porphyrias"
+    },
+    {
+      "title": "Overview of Porphyrias",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/the-porphyrias/overview-of-porphyrias"
+    },
+    {
+      "title": "Porphyria Cutanea Tarda",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/the-porphyrias/porphyria-cutanea-tarda"
+    },
+    {
+      "title": "Acquired Platelet Dysfunction",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/acquired-platelet-dysfunction"
+    },
+    {
+      "title": "Hemolytic-Uremic Syndrome (HUS)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/hemolytic-uremic-syndrome-hus"
+    },
+    {
+      "title": "Immune Thrombocytopenia (ITP)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/immune-thrombocytopenia-itp"
+    },
+    {
+      "title": "Inherited Platelet Function Disorders",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/inherited-platelet-function-disorders"
+    },
+    {
+      "title": "Overview of Platelet Disorders",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/overview-of-platelet-disorders"
+    },
+    {
+      "title": "Thrombocytopenia Due to Splenic Sequestration",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/thrombocytopenia-due-to-splenic-sequestration"
+    },
+    {
+      "title": "Thrombocytopenia: Other Causes",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/thrombocytopenia-other-causes"
+    },
+    {
+      "title": "Thrombotic Thrombocytopenic Purpura (TTP)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/thrombotic-thrombocytopenic-purpura-ttp"
+    },
+    {
+      "title": "Von Willebrand Disease",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombocytopenia-and-platelet-dysfunction/von-willebrand-disease"
+    },
+    {
+      "title": "Antiphospholipid Syndrome (APS)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/antiphospholipid-syndrome-aps"
+    },
+    {
+      "title": "Antithrombin Deficiency",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/antithrombin-deficiency"
+    },
+    {
+      "title": "Elevated Factor VIII, IX, and XI Levels",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/elevated-factor-viii-ix-and-xi-levels"
+    },
+    {
+      "title": "Factor V Resistance to Activated Protein C (APC)",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/factor-v-resistance-to-activated-protein-c-apc"
+    },
+    {
+      "title": "Hyperhomocysteinemia",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/hyperhomocysteinemia"
+    },
+    {
+      "title": "Overview of Thrombotic Disorders",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/overview-of-thrombotic-disorders"
+    },
+    {
+      "title": "Protein C Deficiency",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/protein-c-deficiency"
+    },
+    {
+      "title": "Protein S Deficiency",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/protein-s-deficiency"
+    },
+    {
+      "title": "Protein Z Deficiency",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/protein-z-deficiency"
+    },
+    {
+      "title": "Prothrombin (Factor II) 20210 Gene Mutation",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/thrombotic-disorders/prothrombin-factor-ii-20210-gene-mutation"
+    },
+    {
+      "title": "Blood Collection",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/transfusion-medicine/blood-collection"
+    },
+    {
+      "title": "Blood Products",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/transfusion-medicine/blood-products"
+    },
+    {
+      "title": "Complications of Transfusion",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/transfusion-medicine/complications-of-transfusion"
+    },
+    {
+      "title": "Technique of Transfusion",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/transfusion-medicine/technique-of-transfusion"
+    },
+    {
+      "title": "Therapeutic Apheresis",
+      "url": "https://www.msdmanuals.com/professional/hematology-and-oncology/transfusion-medicine/therapeutic-apheresis"
+    }
+  ]
+}

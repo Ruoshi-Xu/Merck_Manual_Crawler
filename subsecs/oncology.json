@@ -1,0 +1,496 @@
+{
+  "source": "https://www.msdmanuals.com/professional/oncology",
+  "page_title": "",
+  "expanded_controls_clicked": 0,
+  "count": 122,
+  "items": [
+    {
+      "title": "Breast Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/breast-cancer/breast-cancer"
+    },
+    {
+      "title": "Breast Cancer Screening and Prevention",
+      "url": "https://www.msdmanuals.com/professional/oncology/breast-cancer/breast-cancer-screening-and-prevention"
+    },
+    {
+      "title": "Phyllodes Tumor",
+      "url": "https://www.msdmanuals.com/professional/oncology/breast-cancer/phyllodes-tumor"
+    },
+    {
+      "title": "Atypical Fibroxanthoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/atypical-fibroxanthoma"
+    },
+    {
+      "title": "Basal Cell Carcinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/basal-cell-carcinoma"
+    },
+    {
+      "title": "Kaposi Sarcoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/kaposi-sarcoma"
+    },
+    {
+      "title": "Keratoacanthoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/keratoacanthoma"
+    },
+    {
+      "title": "Melanoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/melanoma"
+    },
+    {
+      "title": "Merkel Cell Carcinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/merkel-cell-carcinoma"
+    },
+    {
+      "title": "Overview of Skin Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/overview-of-skin-cancer"
+    },
+    {
+      "title": "Paget Disease of the Breast",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/paget-disease-of-the-breast"
+    },
+    {
+      "title": "Squamous Cell Carcinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/squamous-cell-carcinoma"
+    },
+    {
+      "title": "Squamous Cell Carcinoma in Situ",
+      "url": "https://www.msdmanuals.com/professional/oncology/cancers-of-the-skin/squamous-cell-carcinoma-in-situ"
+    },
+    {
+      "title": "Gastrinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/gastrinoma"
+    },
+    {
+      "title": "Gastrointestinal Neuroendocrine Tumors and Carcinoid Syndrome",
+      "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/gastrointestinal-neuroendocrine-tumors-and-carcinoid-syndrome"
+    },
+    {
+      "title": "Glucagonoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/glucagonoma"
+    },
+    {
+      "title": "Insulinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/insulinoma"
+    },
+    {
+      "title": "Overview of Gastrointestinal and Pancreatic Neuroendocrine Tumors (NETs)",
+      "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/overview-of-gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets"
+    },
+    {
+      "title": "Vipoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/gastrointestinal-and-pancreatic-neuroendocrine-tumors-nets/vipoma"
+    },
+    {
+      "title": "Bladder Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/genitourinary-cancers/bladder-cancer"
+    },
+    {
+      "title": "Penile Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/genitourinary-cancers/penile-cancer"
+    },
+    {
+      "title": "Prostate Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/genitourinary-cancers/prostate-cancer"
+    },
+    {
+      "title": "Renal Cell Carcinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/genitourinary-cancers/renal-cell-carcinoma"
+    },
+    {
+      "title": "Renal Metastases",
+      "url": "https://www.msdmanuals.com/professional/oncology/genitourinary-cancers/renal-metastases"
+    },
+    {
+      "title": "Renal Pelvic and Ureteral Cancers",
+      "url": "https://www.msdmanuals.com/professional/oncology/genitourinary-cancers/renal-pelvic-and-ureteral-cancers"
+    },
+    {
+      "title": "Testicular Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/genitourinary-cancers/testicular-cancer"
+    },
+    {
+      "title": "Urethral Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/genitourinary-cancers/urethral-cancer"
+    },
+    {
+      "title": "Cervical Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/cervical-cancer"
+    },
+    {
+      "title": "Cervical Cancer Screening and Prevention",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/cervical-cancer-screening-and-prevention"
+    },
+    {
+      "title": "Endometrial Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/endometrial-cancer"
+    },
+    {
+      "title": "Gestational Trophoblastic Disease",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/gestational-trophoblastic-disease"
+    },
+    {
+      "title": "Introduction to Gynecologic Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/introduction-to-gynecologic-tumors"
+    },
+    {
+      "title": "Ovarian, Fallopian Tube, and Peritoneal Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/ovarian-fallopian-tube-and-peritoneal-cancer"
+    },
+    {
+      "title": "Uterine Sarcomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/uterine-sarcomas"
+    },
+    {
+      "title": "Vaginal Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/vaginal-cancer"
+    },
+    {
+      "title": "Vulvar Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/gynecologic-tumors/vulvar-cancer"
+    },
+    {
+      "title": "Gliomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/intracranial-and-spinal-tumors/gliomas"
+    },
+    {
+      "title": "Medulloblastomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/intracranial-and-spinal-tumors/medulloblastomas"
+    },
+    {
+      "title": "Meningiomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/intracranial-and-spinal-tumors/meningiomas"
+    },
+    {
+      "title": "Overview of Intracranial Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/intracranial-and-spinal-tumors/overview-of-intracranial-tumors"
+    },
+    {
+      "title": "Pineal Region Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/intracranial-and-spinal-tumors/pineal-region-tumors"
+    },
+    {
+      "title": "Pituitary Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/intracranial-and-spinal-tumors/pituitary-tumors"
+    },
+    {
+      "title": "Primary Brain Lymphomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/intracranial-and-spinal-tumors/primary-brain-lymphomas"
+    },
+    {
+      "title": "Spinal Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/intracranial-and-spinal-tumors/spinal-tumors"
+    },
+    {
+      "title": "Acute Lymphoblastic Leukemia (ALL)",
+      "url": "https://www.msdmanuals.com/professional/oncology/leukemias/acute-lymphoblastic-leukemia-all"
+    },
+    {
+      "title": "Acute Myeloid Leukemia (AML)",
+      "url": "https://www.msdmanuals.com/professional/oncology/leukemias/acute-myeloid-leukemia-aml"
+    },
+    {
+      "title": "Chronic Lymphocytic Leukemia (CLL)",
+      "url": "https://www.msdmanuals.com/professional/oncology/leukemias/chronic-lymphocytic-leukemia-cll"
+    },
+    {
+      "title": "Chronic Myeloid Leukemia (CML)",
+      "url": "https://www.msdmanuals.com/professional/oncology/leukemias/chronic-myeloid-leukemia-cml"
+    },
+    {
+      "title": "Myelodysplastic Syndromes (MDS)",
+      "url": "https://www.msdmanuals.com/professional/oncology/leukemias/myelodysplastic-syndromes-mds"
+    },
+    {
+      "title": "Overview of Leukemia",
+      "url": "https://www.msdmanuals.com/professional/oncology/leukemias/overview-of-leukemia"
+    },
+    {
+      "title": "Hepatocellular Carcinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/liver-cancers/hepatocellular-carcinoma"
+    },
+    {
+      "title": "Metastatic Liver Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/liver-cancers/metastatic-liver-cancer"
+    },
+    {
+      "title": "Other Primary Liver Cancers",
+      "url": "https://www.msdmanuals.com/professional/oncology/liver-cancers/other-primary-liver-cancers"
+    },
+    {
+      "title": "Burkitt Lymphoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/lymphomas/burkitt-lymphoma"
+    },
+    {
+      "title": "Cutaneous T-cell Lymphomas (CTCL)",
+      "url": "https://www.msdmanuals.com/professional/oncology/lymphomas/cutaneous-t-cell-lymphomas-ctcl"
+    },
+    {
+      "title": "Hodgkin Lymphoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/lymphomas/hodgkin-lymphoma"
+    },
+    {
+      "title": "Non-Hodgkin Lymphomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/lymphomas/non-hodgkin-lymphomas"
+    },
+    {
+      "title": "Overview of Lymphomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/lymphomas/overview-of-lymphomas"
+    },
+    {
+      "title": "Multiple Endocrine Neoplasia, Type 1 (MEN 1)",
+      "url": "https://www.msdmanuals.com/professional/oncology/multiple-endocrine-neoplasia-men-syndromes/multiple-endocrine-neoplasia-type-1-men-1"
+    },
+    {
+      "title": "Multiple Endocrine Neoplasia, Type 2A (MEN 2A)",
+      "url": "https://www.msdmanuals.com/professional/oncology/multiple-endocrine-neoplasia-men-syndromes/multiple-endocrine-neoplasia-type-2a-men-2a"
+    },
+    {
+      "title": "Multiple Endocrine Neoplasia, Type 2B (MEN 2B)",
+      "url": "https://www.msdmanuals.com/professional/oncology/multiple-endocrine-neoplasia-men-syndromes/multiple-endocrine-neoplasia-type-2b-men-2b"
+    },
+    {
+      "title": "Multiple Endocrine Neoplasia, Type 4 (MEN 4)",
+      "url": "https://www.msdmanuals.com/professional/oncology/multiple-endocrine-neoplasia-men-syndromes/multiple-endocrine-neoplasia-type-4-men-4"
+    },
+    {
+      "title": "Overview of Multiple Endocrine Neoplasias (MEN)",
+      "url": "https://www.msdmanuals.com/professional/oncology/multiple-endocrine-neoplasia-men-syndromes/overview-of-multiple-endocrine-neoplasias-men"
+    },
+    {
+      "title": "Cancer Diagnosis",
+      "url": "https://www.msdmanuals.com/professional/oncology/overview-of-cancer/cancer-diagnosis"
+    },
+    {
+      "title": "Cancer Screening",
+      "url": "https://www.msdmanuals.com/professional/oncology/overview-of-cancer/cancer-screening"
+    },
+    {
+      "title": "Cellular and Molecular Basis of Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/overview-of-cancer/cellular-and-molecular-basis-of-cancer"
+    },
+    {
+      "title": "Metastatic Carcinoma of Unknown Primary Origin",
+      "url": "https://www.msdmanuals.com/professional/oncology/overview-of-cancer/metastatic-carcinoma-of-unknown-primary-origin"
+    },
+    {
+      "title": "Overview of Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/overview-of-cancer/overview-of-cancer"
+    },
+    {
+      "title": "Paraneoplastic Syndromes",
+      "url": "https://www.msdmanuals.com/professional/oncology/overview-of-cancer/paraneoplastic-syndromes"
+    },
+    {
+      "title": "Sequelae of Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/overview-of-cancer/sequelae-of-cancer"
+    },
+    {
+      "title": "Astrocytomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/astrocytomas"
+    },
+    {
+      "title": "Ependymomas",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/ependymomas"
+    },
+    {
+      "title": "Medulloblastoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/medulloblastoma"
+    },
+    {
+      "title": "Neuroblastoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/neuroblastoma"
+    },
+    {
+      "title": "Overview of Central Nervous System Tumors in Children",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/overview-of-central-nervous-system-tumors-in-children"
+    },
+    {
+      "title": "Overview of Pediatric Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/overview-of-pediatric-cancer"
+    },
+    {
+      "title": "Retinoblastoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/retinoblastoma"
+    },
+    {
+      "title": "Rhabdomyosarcoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/rhabdomyosarcoma"
+    },
+    {
+      "title": "Wilms Tumor",
+      "url": "https://www.msdmanuals.com/professional/oncology/pediatric-cancers/wilms-tumor"
+    },
+    {
+      "title": "Cachexia in Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/principles-of-cancer-therapy/cachexia-in-cancer"
+    },
+    {
+      "title": "Cancer Surgery",
+      "url": "https://www.msdmanuals.com/professional/oncology/principles-of-cancer-therapy/cancer-surgery"
+    },
+    {
+      "title": "Management of Adverse Effects of Cancer Therapy",
+      "url": "https://www.msdmanuals.com/professional/oncology/principles-of-cancer-therapy/management-of-adverse-effects-of-cancer-therapy"
+    },
+    {
+      "title": "Overview of Cancer Therapy",
+      "url": "https://www.msdmanuals.com/professional/oncology/principles-of-cancer-therapy/overview-of-cancer-therapy"
+    },
+    {
+      "title": "Radiation Therapy for Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/principles-of-cancer-therapy/radiation-therapy-for-cancer"
+    },
+    {
+      "title": "Systemic Cancer Therapy",
+      "url": "https://www.msdmanuals.com/professional/oncology/principles-of-cancer-therapy/systemic-cancer-therapy"
+    },
+    {
+      "title": "Host Response to Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumor-immunology/host-response-to-tumors"
+    },
+    {
+      "title": "Immunotherapy of Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumor-immunology/immunotherapy-of-cancer"
+    },
+    {
+      "title": "Tumor Antigens",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumor-immunology/tumor-antigens"
+    },
+    {
+      "title": "Tumor Immunodiagnosis",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumor-immunology/tumor-immunodiagnosis"
+    },
+    {
+      "title": "Benign Bone Tumors and Cysts",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-bones-and-joints/benign-bone-tumors-and-cysts"
+    },
+    {
+      "title": "Joint Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-bones-and-joints/joint-tumors"
+    },
+    {
+      "title": "Metastatic Bone Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-bones-and-joints/metastatic-bone-tumors"
+    },
+    {
+      "title": "Overview of Bone and Joint Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-bones-and-joints/overview-of-bone-and-joint-tumors"
+    },
+    {
+      "title": "Primary Malignant Bone Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-bones-and-joints/primary-malignant-bone-tumors"
+    },
+    {
+      "title": "Anal Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/anal-cancer"
+    },
+    {
+      "title": "Benign Esophageal Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/benign-esophageal-tumors"
+    },
+    {
+      "title": "Colorectal Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/colorectal-cancer"
+    },
+    {
+      "title": "Colorectal Cancer Screening",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/colorectal-cancer-screening"
+    },
+    {
+      "title": "Esophageal Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/esophageal-cancer"
+    },
+    {
+      "title": "Familial Adenomatous Polyposis",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/familial-adenomatous-polyposis"
+    },
+    {
+      "title": "Gastrointestinal Stromal Tumors (GISTs)",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/gastrointestinal-stromal-tumors-gists"
+    },
+    {
+      "title": "Lynch Syndrome",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/lynch-syndrome"
+    },
+    {
+      "title": "MUTYH Polyposis Syndrome",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/mutyh-polyposis-syndrome"
+    },
+    {
+      "title": "Pancreatic Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/pancreatic-cancer"
+    },
+    {
+      "title": "Peutz-Jeghers Syndrome",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/peutz-jeghers-syndrome"
+    },
+    {
+      "title": "Polyps of the Colon and Rectum",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/polyps-of-the-colon-and-rectum"
+    },
+    {
+      "title": "Small-Bowel Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/small-bowel-tumors"
+    },
+    {
+      "title": "Stomach Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-gastrointestinal-tract/stomach-cancer"
+    },
+    {
+      "title": "Jaw Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/jaw-tumors"
+    },
+    {
+      "title": "Laryngeal Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/laryngeal-cancer"
+    },
+    {
+      "title": "Nasopharyngeal Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/nasopharyngeal-cancer"
+    },
+    {
+      "title": "Oral Squamous Cell Carcinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/oral-squamous-cell-carcinoma"
+    },
+    {
+      "title": "Oropharyngeal Squamous Cell Carcinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/oropharyngeal-squamous-cell-carcinoma"
+    },
+    {
+      "title": "Otic Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/otic-tumors"
+    },
+    {
+      "title": "Overview of Head and Neck Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/overview-of-head-and-neck-tumors"
+    },
+    {
+      "title": "Paranasal Sinus Cancer",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/paranasal-sinus-cancer"
+    },
+    {
+      "title": "Salivary Gland Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-head-and-neck/salivary-gland-tumors"
+    },
+    {
+      "title": "Chest Wall Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-lungs/chest-wall-tumors"
+    },
+    {
+      "title": "Lung Carcinoma",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-lungs/lung-carcinoma"
+    },
+    {
+      "title": "Neuroendocrine Tumors of the Lungs",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-lungs/neuroendocrine-tumors-of-the-lungs"
+    },
+    {
+      "title": "Overview of Lung Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-lungs/overview-of-lung-tumors"
+    },
+    {
+      "title": "Tracheal Tumors",
+      "url": "https://www.msdmanuals.com/professional/oncology/tumors-of-the-lungs/tracheal-tumors"
+    }
+  ]
+}

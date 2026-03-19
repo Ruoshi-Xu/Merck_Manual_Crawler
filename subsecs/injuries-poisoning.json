@@ -1,0 +1,896 @@
+{
+  "source": "https://www.msdmanuals.com/professional/injuries-poisoning",
+  "page_title": "",
+  "expanded_controls_clicked": 0,
+  "count": 222,
+  "items": [
+    {
+      "title": "Hepatic Injury",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/hepatic-injury"
+    },
+    {
+      "title": "Overview of Abdominal Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/overview-of-abdominal-trauma"
+    },
+    {
+      "title": "Splenic Injury",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/abdominal-trauma/splenic-injury"
+    },
+    {
+      "title": "Altitude Illness",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/altitude-illness/altitude-illness"
+    },
+    {
+      "title": "Approach to the Trauma Patient",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
+    },
+    {
+      "title": "Alligator, Crocodile, Iguana, and Venomous Lizard Bites",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/alligator-crocodile-iguana-and-venomous-lizard-bites"
+    },
+    {
+      "title": "Centipede and Millipede Bites",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/centipede-and-millipede-bites"
+    },
+    {
+      "title": "Cnidaria (Coelenterates, such as Jellyfish and Sea Anemones) Stings",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/cnidaria-coelenterates-such-as-jellyfish-and-sea-anemones-stings"
+    },
+    {
+      "title": "Human and Mammal Bites",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/human-and-mammal-bites"
+    },
+    {
+      "title": "Insect Stings",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/insect-stings"
+    },
+    {
+      "title": "Mite Bites",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/mite-bites"
+    },
+    {
+      "title": "Mollusk Stings",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/mollusk-stings"
+    },
+    {
+      "title": "Other Arthropod Bites",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/other-arthropod-bites"
+    },
+    {
+      "title": "Overview of Marine Bites and Stings",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/overview-of-marine-bites-and-stings"
+    },
+    {
+      "title": "Puss Moth Caterpillar (Asp) Stings",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/puss-moth-caterpillar-asp-stings"
+    },
+    {
+      "title": "Scorpion Stings",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/scorpion-stings"
+    },
+    {
+      "title": "Sea Urchin Stings",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/sea-urchin-stings"
+    },
+    {
+      "title": "Snakebites",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/snakebites"
+    },
+    {
+      "title": "Spider Bites",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/spider-bites"
+    },
+    {
+      "title": "Stingray Stings",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/stingray-stings"
+    },
+    {
+      "title": "Tick Bites",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/tick-bites"
+    },
+    {
+      "title": "Tick Paralysis",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/tick-paralysis"
+    },
+    {
+      "title": "Burns",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/burns/burns"
+    },
+    {
+      "title": "Smoke Inhalation",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/burns/smoke-inhalation"
+    },
+    {
+      "title": "Frostbite",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/cold-injury/frostbite"
+    },
+    {
+      "title": "Hypothermia",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/cold-injury/hypothermia"
+    },
+    {
+      "title": "Nonfreezing Tissue Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/cold-injury/nonfreezing-tissue-injuries"
+    },
+    {
+      "title": "Overview of Cold Injury",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/cold-injury/overview-of-cold-injury"
+    },
+    {
+      "title": "Elbow Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/elbow-dislocations"
+    },
+    {
+      "title": "Finger Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/finger-dislocations"
+    },
+    {
+      "title": "Hip Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/hip-dislocations"
+    },
+    {
+      "title": "Knee (Tibiofemoral) Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/knee-tibiofemoral-dislocations"
+    },
+    {
+      "title": "Overview of Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/overview-of-dislocations"
+    },
+    {
+      "title": "Patellar Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/patellar-dislocations"
+    },
+    {
+      "title": "Perilunate and Lunate Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/perilunate-and-lunate-dislocations"
+    },
+    {
+      "title": "Radial Head Subluxations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/radial-head-subluxations"
+    },
+    {
+      "title": "Shoulder Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/dislocations/shoulder-dislocations"
+    },
+    {
+      "title": "Drowning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/drowning/drowning"
+    },
+    {
+      "title": "Electrical Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/electrical-and-lightning-injuries/electrical-injuries"
+    },
+    {
+      "title": "Lightning Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/electrical-and-lightning-injuries/lightning-injuries"
+    },
+    {
+      "title": "Corneal Abrasions and Corneal Foreign Bodies",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/eye-trauma/corneal-abrasions-and-corneal-foreign-bodies"
+    },
+    {
+      "title": "Eyelid Contusions and Lacerations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/eye-trauma/eyelid-contusions-and-lacerations"
+    },
+    {
+      "title": "Globe Injury",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/eye-trauma/globe-injury"
+    },
+    {
+      "title": "Ocular Burns",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/eye-trauma/ocular-burns"
+    },
+    {
+      "title": "Overview of Eye Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/eye-trauma/overview-of-eye-trauma"
+    },
+    {
+      "title": "Posttraumatic Iridocyclitis",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/eye-trauma/posttraumatic-iridocyclitis"
+    },
+    {
+      "title": "External Ear Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/facial-trauma/external-ear-trauma"
+    },
+    {
+      "title": "Fractures of the Mandible and Midface",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/facial-trauma/fractures-of-the-mandible-and-midface"
+    },
+    {
+      "title": "Fractures of the Nose",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/facial-trauma/fractures-of-the-nose"
+    },
+    {
+      "title": "Temporal Bone Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/facial-trauma/temporal-bone-fractures"
+    },
+    {
+      "title": "Ankle Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/ankle-fractures"
+    },
+    {
+      "title": "Calcaneal Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/calcaneal-fractures"
+    },
+    {
+      "title": "Clavicle Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/clavicle-fractures"
+    },
+    {
+      "title": "Compartment Syndrome",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/compartment-syndrome"
+    },
+    {
+      "title": "Distal Humeral Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/distal-humeral-fractures"
+    },
+    {
+      "title": "Distal Radius Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/distal-radius-fractures"
+    },
+    {
+      "title": "Femoral Shaft Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/femoral-shaft-fractures"
+    },
+    {
+      "title": "Fingertip Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/fingertip-fractures"
+    },
+    {
+      "title": "Fracture-Dislocation of the Midfoot (Lisfranc Injury)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/fracture-dislocation-of-the-midfoot-lisfranc-injury"
+    },
+    {
+      "title": "Fractures of the 5th Metatarsal Bone",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/fractures-of-the-5th-metatarsal-bone"
+    },
+    {
+      "title": "Hip Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/hip-fractures"
+    },
+    {
+      "title": "Isolated Olecranon Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/isolated-olecranon-fractures"
+    },
+    {
+      "title": "Metacarpal Neck Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/metacarpal-neck-fractures"
+    },
+    {
+      "title": "Overview of Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/overview-of-fractures"
+    },
+    {
+      "title": "Pediatric Physeal (Growth Plate) Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/pediatric-physeal-growth-plate-fractures"
+    },
+    {
+      "title": "Pelvic Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/pelvic-fractures"
+    },
+    {
+      "title": "Proximal Humeral Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/proximal-humeral-fractures"
+    },
+    {
+      "title": "Radial Head Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/radial-head-fractures"
+    },
+    {
+      "title": "Scaphoid (Navicular) Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/scaphoid-navicular-fractures"
+    },
+    {
+      "title": "Toe Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/toe-fractures"
+    },
+    {
+      "title": "Ulnar and Radial Shaft Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/ulnar-and-radial-shaft-fractures"
+    },
+    {
+      "title": "Vertebral Compression Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/vertebral-compression-fractures"
+    },
+    {
+      "title": "Bladder Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/genitourinary-tract-trauma/bladder-trauma"
+    },
+    {
+      "title": "Genital Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/genitourinary-tract-trauma/genital-trauma"
+    },
+    {
+      "title": "Renal Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/genitourinary-tract-trauma/renal-trauma"
+    },
+    {
+      "title": "Ureteral Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/genitourinary-tract-trauma/ureteral-trauma"
+    },
+    {
+      "title": "Urethral Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/genitourinary-tract-trauma/urethral-trauma"
+    },
+    {
+      "title": "Heat Cramps",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/heat-cramps"
+    },
+    {
+      "title": "Heat Exhaustion",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/heat-exhaustion"
+    },
+    {
+      "title": "Heatstroke",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/heatstroke"
+    },
+    {
+      "title": "Malignant Hyperthermia",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/malignant-hyperthermia"
+    },
+    {
+      "title": "Neuroleptic Malignant Syndrome",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/neuroleptic-malignant-syndrome"
+    },
+    {
+      "title": "Overview of Heat Illness",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/overview-of-heat-illness"
+    },
+    {
+      "title": "Serotonin Syndrome",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/heat-illness/serotonin-syndrome"
+    },
+    {
+      "title": "How To Cleanse, Irrigate, Debride, and Dress Wounds",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-cleanse-irrigate-debride-and-dress-wounds"
+    },
+    {
+      "title": "How To Repair a Laceration With a Subcuticular Running Suture",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-a-subcuticular-running-suture"
+    },
+    {
+      "title": "How To Repair a Laceration With Buried Deep Dermal Sutures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-buried-deep-dermal-sutures"
+    },
+    {
+      "title": "How To Repair a Laceration With Horizontal Mattress Sutures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-horizontal-mattress-sutures"
+    },
+    {
+      "title": "How To Repair a Laceration With Simple Interrupted Sutures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-simple-interrupted-sutures"
+    },
+    {
+      "title": "How To Repair a Laceration With Stapling",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-stapling"
+    },
+    {
+      "title": "How To Repair a Laceration With Tissue Adhesive",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-tissue-adhesive"
+    },
+    {
+      "title": "How To Repair a Laceration With Vertical Mattress Sutures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-care-for-wounds-and-lacerations/how-to-repair-a-laceration-with-vertical-mattress-sutures"
+    },
+    {
+      "title": "How To Do a Digital Nerve Block",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-a-digital-nerve-block"
+    },
+    {
+      "title": "How To Do a Median Nerve Block",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-a-median-nerve-block"
+    },
+    {
+      "title": "How To Do a Radial Nerve Block",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-a-radial-nerve-block"
+    },
+    {
+      "title": "How To Do an Infraorbital Nerve Block, Percutaneous",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-an-infraorbital-nerve-block-percutaneous"
+    },
+    {
+      "title": "How To Do an Ophthalmic Nerve Block",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-an-ophthalmic-nerve-block"
+    },
+    {
+      "title": "How To Do an Ulnar Nerve Block",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-an-ulnar-nerve-block"
+    },
+    {
+      "title": "How To Do an Ultrasound-Guided Peripheral Nerve Block",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-an-ultrasound-guided-peripheral-nerve-block"
+    },
+    {
+      "title": "How To Do Local Wound Infiltration",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-local-wound-infiltration"
+    },
+    {
+      "title": "How To Do Procedural Sedation and Analgesia",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-anesthesia-procedures/how-to-do-procedural-sedation-and-analgesia"
+    },
+    {
+      "title": "How To Apply a Cast",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-casting-procedures/how-to-apply-a-cast"
+    },
+    {
+      "title": "How To Apply a Short Arm Cast",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-casting-procedures/how-to-apply-a-short-arm-cast"
+    },
+    {
+      "title": "How To Apply a Short Leg Cast",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-casting-procedures/how-to-apply-a-short-leg-cast"
+    },
+    {
+      "title": "How To Fit and Walk With Underarm Crutches",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-casting-procedures/how-to-fit-and-walk-with-underarm-crutches"
+    },
+    {
+      "title": "How To Remove a Cast",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-casting-procedures/how-to-remove-a-cast"
+    },
+    {
+      "title": "How To Measure Compartment Pressure in a Forearm",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-other-orthopedic-procedures/how-to-measure-compartment-pressure-in-a-forearm"
+    },
+    {
+      "title": "How To Measure Compartment Pressure in the Lower Leg",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-other-orthopedic-procedures/how-to-measure-compartment-pressure-in-the-lower-leg"
+    },
+    {
+      "title": "How To Remove a Ring Using a Manual Ring Cutter",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-other-orthopedic-procedures/how-to-remove-a-ring-using-a-manual-ring-cutter"
+    },
+    {
+      "title": "How To Remove a Ring Using the String Method",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-other-orthopedic-procedures/how-to-remove-a-ring-using-the-string-method"
+    },
+    {
+      "title": "How To Debride and Dress a Burn",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-debride-and-dress-a-burn"
+    },
+    {
+      "title": "How To Do Burn Escharotomy",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-do-burn-escharotomy"
+    },
+    {
+      "title": "How To Do Nail Trephination",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-do-nail-trephination"
+    },
+    {
+      "title": "How To Incise and Drain an Abscess",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-incise-and-drain-an-abscess"
+    },
+    {
+      "title": "How To Remove a Deep Fishhook",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-remove-a-deep-fishhook"
+    },
+    {
+      "title": "How To Remove a Shallow Fishhook",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-remove-a-shallow-fishhook"
+    },
+    {
+      "title": "How To Remove a Tick",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-remove-a-tick"
+    },
+    {
+      "title": "How To Treat an Ingrown Toenail",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-do-skin-soft-tissue-and-minor-surgical-procedures/how-to-treat-an-ingrown-toenail"
+    },
+    {
+      "title": "How To Reduce a Lateral Patellar Dislocation",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-a-lateral-patellar-dislocation"
+    },
+    {
+      "title": "How To Reduce a Posterior Elbow Dislocation",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-a-posterior-elbow-dislocation"
+    },
+    {
+      "title": "How To Reduce a Posterior Hip Dislocation",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-a-posterior-hip-dislocation"
+    },
+    {
+      "title": "How To Reduce a Radial Head Subluxation (Nursemaid Elbow)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-a-radial-head-subluxation-nursemaid-elbow"
+    },
+    {
+      "title": "How To Reduce an Ankle Dislocation",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-an-ankle-dislocation"
+    },
+    {
+      "title": "How To Reduce Anterior Shoulder Dislocations Using External Rotation (Hennepin Technique)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-anterior-shoulder-dislocations-using-external-rotation-hennepin-technique"
+    },
+    {
+      "title": "How To Reduce Anterior Shoulder Dislocations Using Scapular Manipulation",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-anterior-shoulder-dislocations-using-scapular-manipulation"
+    },
+    {
+      "title": "How To Reduce Anterior Shoulder Dislocations Using the Davos Technique",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-anterior-shoulder-dislocations-using-the-davos-technique"
+    },
+    {
+      "title": "How To Reduce Anterior Shoulder Dislocations Using the FARES Method",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-anterior-shoulder-dislocations-using-the-fares-method"
+    },
+    {
+      "title": "How To Reduce Anterior Shoulder Dislocations Using the Stimson Technique",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-anterior-shoulder-dislocations-using-the-stimson-technique"
+    },
+    {
+      "title": "How To Reduce Anterior Shoulder Dislocations Using Traction-Countertraction",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-anterior-shoulder-dislocations-using-traction-countertraction"
+    },
+    {
+      "title": "How To Reduce Posterior Shoulder Dislocations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/how-to-reduce-posterior-shoulder-dislocations"
+    },
+    {
+      "title": "Overview of Shoulder Dislocation Reduction Techniques",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-reduce-dislocations-and-subluxations/overview-of-shoulder-dislocation-reduction-techniques"
+    },
+    {
+      "title": "How To Apply a Femoral Traction Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-a-lower-limb/how-to-apply-a-femoral-traction-splint"
+    },
+    {
+      "title": "How To Apply a Knee Immobilizer",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-a-lower-limb/how-to-apply-a-knee-immobilizer"
+    },
+    {
+      "title": "How To Apply a Posterior Ankle Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-a-lower-limb/how-to-apply-a-posterior-ankle-splint"
+    },
+    {
+      "title": "How To Apply a Sugar-Tong Ankle Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-a-lower-limb/how-to-apply-a-sugar-tong-ankle-splint"
+    },
+    {
+      "title": "How To Buddy-Tape Toes",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-a-lower-limb/how-to-buddy-tape-toes"
+    },
+    {
+      "title": "How To Apply a Fixed Finger Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-an-upper-limb/how-to-apply-a-fixed-finger-splint"
+    },
+    {
+      "title": "How To Apply a Long Arm Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-an-upper-limb/how-to-apply-a-long-arm-splint"
+    },
+    {
+      "title": "How To Apply a Shoulder Sling and Swathe",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-an-upper-limb/how-to-apply-a-shoulder-sling-and-swathe"
+    },
+    {
+      "title": "How To Apply a Sugar Tong Arm Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-an-upper-limb/how-to-apply-a-sugar-tong-arm-splint"
+    },
+    {
+      "title": "How To Apply a Thumb Spica Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-an-upper-limb/how-to-apply-a-thumb-spica-splint"
+    },
+    {
+      "title": "How To Apply a Volar Arm Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-an-upper-limb/how-to-apply-a-volar-arm-splint"
+    },
+    {
+      "title": "How To Apply an Ulnar Gutter Splint",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-an-upper-limb/how-to-apply-an-ulnar-gutter-splint"
+    },
+    {
+      "title": "How To Buddy-Tape Fingers",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/how-to-splint-or-immobilize-an-upper-limb/how-to-buddy-tape-fingers"
+    },
+    {
+      "title": "Arterial Gas Embolism",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/arterial-gas-embolism"
+    },
+    {
+      "title": "Decompression Sickness",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/decompression-sickness"
+    },
+    {
+      "title": "Dental, Mask, and Eye Barotrauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/dental-mask-and-eye-barotrauma"
+    },
+    {
+      "title": "Diving Precautions and Prevention of Diving Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/diving-precautions-and-prevention-of-diving-injuries"
+    },
+    {
+      "title": "Ear and Sinus Barotrauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/ear-and-sinus-barotrauma"
+    },
+    {
+      "title": "Gas Toxicity During Diving",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/gas-toxicity-during-diving"
+    },
+    {
+      "title": "Gastrointestinal Barotrauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/gastrointestinal-barotrauma"
+    },
+    {
+      "title": "Immersion Pulmonary Edema",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/immersion-pulmonary-edema"
+    },
+    {
+      "title": "Overview of Barotrauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/overview-of-barotrauma"
+    },
+    {
+      "title": "Overview of Diving Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/overview-of-diving-injuries"
+    },
+    {
+      "title": "Pulmonary Barotrauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/pulmonary-barotrauma"
+    },
+    {
+      "title": "Recompression Therapy",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/injury-during-diving-or-work-in-compressed-air/recompression-therapy"
+    },
+    {
+      "title": "Abrasions",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/abrasions"
+    },
+    {
+      "title": "Skin Lacerations",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/lacerations-and-abrasions/skin-lacerations"
+    },
+    {
+      "title": "Anticholinergic Chemical-Warfare Compounds",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/anticholinergic-chemical-warfare-compounds"
+    },
+    {
+      "title": "Biological Agents as Weapons",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/biological-agents-as-weapons"
+    },
+    {
+      "title": "Explosives and Blast Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/explosives-and-blast-injuries"
+    },
+    {
+      "title": "Incendiary Chemical-Warfare Agents and Hydrogen Fluoride (HF)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/incendiary-chemical-warfare-agents-and-hydrogen-fluoride-hf"
+    },
+    {
+      "title": "Nerve Chemical-Warfare Agents",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/nerve-chemical-warfare-agents"
+    },
+    {
+      "title": "Overview of Chemical-Warfare Agents",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/overview-of-chemical-warfare-agents"
+    },
+    {
+      "title": "Overview of Incidents Involving Mass-Casualty Weapons",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/overview-of-incidents-involving-mass-casualty-weapons"
+    },
+    {
+      "title": "Pulmonary Chemical-Warfare Agents",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/pulmonary-chemical-warfare-agents"
+    },
+    {
+      "title": "Radiological Weapons",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/radiological-weapons"
+    },
+    {
+      "title": "Riot-Control Chemical Agents",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/riot-control-chemical-agents"
+    },
+    {
+      "title": "Systemic Asphyxiant Chemical-Warfare Agents",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/systemic-asphyxiant-chemical-warfare-agents"
+    },
+    {
+      "title": "Toxins as Mass-Casualty Weapons",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/toxins-as-mass-casualty-weapons"
+    },
+    {
+      "title": "Vesicant Chemical-Warfare Agents",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/mass-casualty-weapons/vesicant-chemical-warfare-agents"
+    },
+    {
+      "title": "Motion Sickness",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/motion-sickness/motion-sickness"
+    },
+    {
+      "title": "Acetaminophen Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/acetaminophen-poisoning"
+    },
+    {
+      "title": "Aspirin and Other Salicylate Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/aspirin-and-other-salicylate-poisoning"
+    },
+    {
+      "title": "Carbon Monoxide Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/carbon-monoxide-poisoning"
+    },
+    {
+      "title": "Caustic Ingestion",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/caustic-ingestion"
+    },
+    {
+      "title": "Fish Poisoning and Shellfish Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/fish-poisoning-and-shellfish-poisoning"
+    },
+    {
+      "title": "General Principles of Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/general-principles-of-poisoning"
+    },
+    {
+      "title": "Hydrocarbon Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/hydrocarbon-poisoning"
+    },
+    {
+      "title": "Iron Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/iron-poisoning"
+    },
+    {
+      "title": "Lead Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/lead-poisoning"
+    },
+    {
+      "title": "Mushroom Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/mushroom-poisoning"
+    },
+    {
+      "title": "Organophosphate Poisoning and Carbamate Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/organophosphate-poisoning-and-carbamate-poisoning"
+    },
+    {
+      "title": "Plant Poisoning",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/plant-poisoning"
+    },
+    {
+      "title": "Symptoms and Treatment of Specific Poisons",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/poisoning/symptoms-and-treatment-of-specific-poisons"
+    },
+    {
+      "title": "Radiation Exposure and Contamination",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/radiation-exposure-and-contamination/radiation-exposure-and-contamination"
+    },
+    {
+      "title": "Spinal Cord Injury in Children",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/spinal-trauma/spinal-cord-injury-in-children"
+    },
+    {
+      "title": "Spinal Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/spinal-trauma/spinal-trauma"
+    },
+    {
+      "title": "Approach to Sports Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/approach-to-sports-injuries"
+    },
+    {
+      "title": "First Metatarsophalangeal (MTP) Joint Sprain",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/first-metatarsophalangeal-mtp-joint-sprain"
+    },
+    {
+      "title": "Flexor Digitorum Profundus (FDP) Avulsion",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/flexor-digitorum-profundus-fdp-avulsion"
+    },
+    {
+      "title": "Glenoid Labral Tear",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/glenoid-labral-tear"
+    },
+    {
+      "title": "Hamstring Strain",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/hamstring-strain"
+    },
+    {
+      "title": "Knee Pain",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/knee-pain"
+    },
+    {
+      "title": "Lateral Epicondylitis",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/lateral-epicondylitis"
+    },
+    {
+      "title": "Medial Epicondylitis",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/medial-epicondylitis"
+    },
+    {
+      "title": "Piriformis Syndrome",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/piriformis-syndrome"
+    },
+    {
+      "title": "Rotator Cuff Injury/Subacromial Bursitis",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/rotator-cuff-injury-subacromial-bursitis"
+    },
+    {
+      "title": "Shin Splints",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/shin-splints"
+    },
+    {
+      "title": "Stress Fractures",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sports-injury/stress-fractures"
+    },
+    {
+      "title": "Achilles Tendon Tears",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/achilles-tendon-tears"
+    },
+    {
+      "title": "Acromioclavicular Joint Sprains",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/acromioclavicular-joint-sprains"
+    },
+    {
+      "title": "Ankle Sprains",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ankle-sprains"
+    },
+    {
+      "title": "Biceps Tendon Tears",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/biceps-tendon-tears"
+    },
+    {
+      "title": "Knee Extensor Mechanism Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/knee-extensor-mechanism-injuries"
+    },
+    {
+      "title": "Knee Sprains and Meniscal Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-meniscal-injuries"
+    },
+    {
+      "title": "Mallet Finger",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/mallet-finger"
+    },
+    {
+      "title": "Overview of Sprains and Other Soft-Tissue Injuries",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/overview-of-sprains-and-other-soft-tissue-injuries"
+    },
+    {
+      "title": "Ulnar Collateral Ligament Sprains",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/sprains-and-other-soft-tissue-injuries/ulnar-collateral-ligament-sprains"
+    },
+    {
+      "title": "Aortic Disruption (Traumatic)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/aortic-disruption-traumatic"
+    },
+    {
+      "title": "Blunt Cardiac Injury",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/blunt-cardiac-injury"
+    },
+    {
+      "title": "Cardiac Tamponade",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/cardiac-tamponade"
+    },
+    {
+      "title": "Flail Chest",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/flail-chest"
+    },
+    {
+      "title": "Hemothorax",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/hemothorax"
+    },
+    {
+      "title": "Overview of Thoracic Trauma",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/overview-of-thoracic-trauma"
+    },
+    {
+      "title": "Pneumothorax (Open)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/pneumothorax-open"
+    },
+    {
+      "title": "Pneumothorax (Tension)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/pneumothorax-tension"
+    },
+    {
+      "title": "Pneumothorax (Traumatic)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/pneumothorax-traumatic"
+    },
+    {
+      "title": "Pulmonary Contusion",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/pulmonary-contusion"
+    },
+    {
+      "title": "Rib Fracture",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/thoracic-trauma/rib-fracture"
+    },
+    {
+      "title": "Sports-Related Concussion",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/sports-related-concussion"
+    },
+    {
+      "title": "Traumatic Brain Injury (TBI)",
+      "url": "https://www.msdmanuals.com/professional/injuries-poisoning/traumatic-brain-injury-tbi/traumatic-brain-injury-tbi"
+    }
+  ]
+}
